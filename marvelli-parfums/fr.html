@@ -23,10 +23,13 @@ main{padding-top:30px}h2,h3,p{margin:0}.head a,footer a,.link{color:var(--g);tex
 @media(max-width:760px){.prices b{font-size:21px}.prices{font-size:15px}.item .row b{font-size:20px}.actions button,.actions a,html[lang=fr] .actions a{padding:8px 10px}}
 @media(max-width:440px){.item .row:last-child{display:grid;grid-template-columns:1fr;gap:10px}.actions{display:grid;grid-template-columns:1fr 1fr}.actions button,.actions a,html[lang=fr] .actions a{padding:8px 2px}}
 .pic{display:block;width:100%;height:220px;object-fit:contain;background:#fff;border-radius:8px;padding:8px;margin-bottom:12px}
+.stage .offer{display:block;width:250px;max-width:100%;margin:14px 0;border-radius:10px;overflow:hidden;border:1px solid #d6af65;box-shadow:0 14px 34px #0a050199;line-height:0}
+.stage .offer img{width:100%;max-width:100%;height:auto;clip-path:none}
+@media(max-width:760px){.stage .offer{width:100%;max-width:172px;border-radius:8px}.stage .offer img{width:100%}}
 </style>
 <div class="note">Maquette non officielle</div>
 <header><div class="brand"><img src="logo.webp" alt=""> <div>MARVELLI<small>PARFUMS</small></div></div><nav><a href="#visit">Adresse</a><a class="lang" lang="ar" href="index.html">العربية</a></nav></header>
-<section class="hero"><div><div class="copy"><div class="gold" dir="ltr" style="text-align:left">MARVELLI · RABAT</div><h1>Choisissez vos parfums</h1><div class="prices"><span>1 parfum à <b>59</b> DH</span><span>4 parfums à <b>199</b> DH</span></div><a class="cta" href="#catalog">Voir les parfums <span>↓</span></a></div><div class="stage"><img src="elegance.webp" alt="Marvelli Élégance"><i></i></div></div></section>
+<section class="hero"><div><div class="copy"><div class="gold" dir="ltr" style="text-align:left">MARVELLI · RABAT</div><h1>Choisissez vos parfums</h1><div class="prices"><span>1 parfum à <b>59</b> DH</span><span>4 parfums à <b>199</b> DH</span></div><a class="cta" href="#catalog">Voir les parfums <span>↓</span></a></div><div class="stage"><a class="offer" href="coffret.webp" target="_blank"><img src="coffret.webp" width="640" height="853" alt="Coffret 5 parfums 30 ml à 249 DH, livraison gratuite"></a><i></i></div></div></section>
 <main id="catalog"><div class="head"><h2>Nos parfums</h2><a href="catalogue.webp" target="_blank">Voir le catalogue ↗</a></div>
 <div class="filters"><div class="tabs"></div><input id="query" type="search" aria-label="Rechercher" placeholder="Nom ou code du parfum…"></div>
 <div id="list"></div><button id="more" class="more outline">Voir plus de parfums ↓</button>
