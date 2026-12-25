@@ -26,11 +26,12 @@ main{padding-top:30px}h2,h3,p{margin:0}.head a,footer a,.link{color:var(--g);tex
 .stage .offer{display:block;width:250px;max-width:100%;margin:14px 0;border-radius:10px;overflow:hidden;border:1px solid #d6af65;box-shadow:0 14px 34px #0a050199;line-height:0}
 .stage .offer img{width:100%;max-width:100%;height:auto;clip-path:none}
 @media(max-width:760px){.stage .offer{width:100%;max-width:172px;border-radius:8px}.stage .offer img{width:100%}}
+.prices small{display:block;font-size:13px;color:#ecc58b;line-height:1.4}
 </style>
 <div class="note">Maquette non officielle</div>
 <header><div class="brand"><img src="logo.webp" alt=""> <div>MARVELLI<small>PARFUMS</small></div></div><nav><a href="#visit">Adresse</a><a class="lang" lang="ar" href="index.html">العربية</a></nav></header>
-<section class="hero"><div><div class="copy"><div class="gold" dir="ltr" style="text-align:left">MARVELLI · RABAT</div><h1>Choisissez vos parfums</h1><div class="prices"><span>1 parfum à <b>59</b> DH</span><span>4 parfums à <b>199</b> DH</span></div><a class="cta" href="#catalog">Voir les parfums <span>↓</span></a></div><div class="stage"><a class="offer" href="coffret.webp" target="_blank"><img src="coffret.webp" width="640" height="853" alt="Coffret 5 parfums 30 ml à 249 DH, livraison gratuite"></a><i></i></div></div></section>
-<main id="catalog"><div class="head"><h2>Nos parfums</h2><a href="catalogue.webp" target="_blank">Voir le catalogue ↗</a></div>
+<section class="hero"><div><div class="copy"><div class="gold" dir="ltr" style="text-align:left">MARVELLI · RABAT</div><h1>Choisissez vos parfums</h1><div class="prices"><span>1 parfum à <b>59</b> DH</span><span>5 parfums à <b>249</b> DH<small>Livraison gratuite</small></span></div><a class="cta" href="#catalog">Voir les parfums <span>↓</span></a></div><div class="stage"><a class="offer" href="coffret.webp" target="_blank"><img src="coffret.webp" width="640" height="853" alt="Coffret 5 parfums 30 ml à 249 DH, livraison gratuite"></a><i></i></div></div></section>
+<main id="catalog"><div class="head"><h2>Nos parfums</h2><a href="catalogue.webp?v=2" target="_blank">Voir le catalogue ↗</a></div>
 <div class="filters"><div class="tabs"></div><input id="query" type="search" aria-label="Rechercher" placeholder="Nom ou code du parfum…"></div>
 <div id="list"></div><button id="more" class="more outline">Voir plus de parfums ↓</button>
 
@@ -47,24 +48,24 @@ const pics=['H-105', 'F-01', 'U-137', 'U-139', 'F-18', 'F-07', 'F-06', 'H-81', '
 const noPic='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><g fill="none" stroke="#b59a6e" stroke-width="3"><rect x="70" y="65" width="60" height="85" rx="10"/><rect x="87" y="42" width="26" height="23" rx="3"/></g><text x="100" y="180" text-anchor="middle" font-family="Arial" font-size="15" fill="#805421">Photo bientôt</text></svg>');
 let cat='A',limit=12,bag=[];
 const norm=v=>v.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g,''),wa=v=>'https://wa.me/212783110162?text='+encodeURIComponent(v),label=p=>p.code+'  '+p.name;
-const prices=[0,59,118,177,199],fr=document.documentElement.lang==='fr',unit=fr?' DH':' درهم';
+const prices=[0,59,118,177,236,249],fr=document.documentElement.lang==='fr',unit=fr?' DH':' درهم';
 function summary(n){
  if(!n)return '';
  const count=fr?'Sélection ':'الاختيارات ';
- const sale=n===4;
- return count+n+' / 4<strong>'+(fr?'Total ':'المجموع ')+(sale?'<del>'+236+unit+'</del>':'')+prices[n]+unit+'</strong>'+(sale?'<small>'+(fr?'Économie de 37 DH':'وفّرت 37 درهم')+'</small>':'')
+ const sale=n===5;
+ return count+n+' / 5<strong>'+(fr?'Total ':'المجموع ')+(sale?'<del>'+295+unit+'</del>':'')+prices[n]+unit+'</strong>'+(sale?'<small>'+(fr?'Économie de 46 DH + livraison gratuite':'وفّرتي 46 درهم + التوصيل فابور')+'</small>':'')+(n===4?'<small>'+(fr?'Ajoutez 1 parfum : 5 à 249 DH, livraison gratuite':'زيد عطر واحد: 5 بـ 249 درهم والتوصيل فابور')+'</small>':'')
 }
-const msg=arr=>wa('Bonjour, je souhaite commander chez Marvelli Parfums.\n'+arr.map(label).join('\n')+'\n'+(fr?'Total des parfums : ':'مجموع العطور: ')+prices[arr.length]+unit+'\nPouvez-vous me confirmer la disponibilité et le prix ? Merci.')
+const msg=arr=>wa('Bonjour, je souhaite commander chez Marvelli Parfums.\n'+arr.map(label).join('\n')+'\n'+(fr?'Total des parfums : ':'مجموع العطور: ')+prices[arr.length]+unit+(arr.length===5?(fr?' (livraison gratuite)':' (التوصيل فابور)'):'')+'\nPouvez-vous me confirmer la disponibilité et le prix ? Merci.')
 for(const [k,v] of Object.entries(cats)){let b=document.createElement('button');b.textContent=v;b.dataset.k=k;b.onclick=()=>{cat=k;limit=12;render()};$('.tabs').append(b)}
 function render(){
 document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===cat))
 let q=$('#query').value.trim(),result=items.filter(p=>(cat==='A'||p.k===cat)&&(!q||norm(q)&&norm(label(p)).includes(norm(q))));
 if(cat==='A'&&!q){let first=['F-06','H-78','U-134','F-48','H-72','U-128'];result.sort((a,b)=>(first.includes(a.code)?first.indexOf(a.code):99)-(first.includes(b.code)?first.indexOf(b.code):99))}
 if(cat==='A'&&!q)result.sort((a,b)=>pics.includes(b.code)-pics.includes(a.code));
-$('#list').innerHTML=result.slice(0,limit).map(p=>'<article class="item'+(pics.includes(p.code)?' has-pic':'')+'">'+'<img class="pic" src="img/'+p.code+'.webp'+(p.code==='H-78'?'?v=2':'')+'" alt="'+p.name+'" loading="lazy" onerror="this.onerror=null;this.src=noPic">'+'<div class="row"><span class="kind">'+cats[p.k]+'</span><span dir="ltr" class="code">'+p.code+'</span></div><h3 dir="ltr">'+p.name+'</h3><div class="row"><b>59 DH</b><div class="actions"><button data-id="'+p.code+'" '+(bag.length===4?'disabled':'')+'>＋ Ajouter</button><a href="'+msg([p])+'">WhatsApp</a></div></div></article>').join('')||'<p>Aucun résultat. Essayez un autre code ou choisissez « Tous ».</p>';
+$('#list').innerHTML=result.slice(0,limit).map(p=>'<article class="item'+(pics.includes(p.code)?' has-pic':'')+'">'+'<img class="pic" src="img/'+p.code+'.webp'+(p.code==='H-78'?'?v=2':'')+'" alt="'+p.name+'" loading="lazy" onerror="this.onerror=null;this.src=noPic">'+'<div class="row"><span class="kind">'+cats[p.k]+'</span><span dir="ltr" class="code">'+p.code+'</span></div><h3 dir="ltr">'+p.name+'</h3><div class="row"><b>59 DH</b><div class="actions"><button data-id="'+p.code+'" '+(bag.length===5?'disabled':'')+'>＋ Ajouter</button><a href="'+msg([p])+'">WhatsApp</a></div></div></article>').join('')||'<p>Aucun résultat. Essayez un autre code ou choisissez « Tous ».</p>';
 $('#more').hidden=result.length<=limit;$('.bar').hidden=!bag.length;$('#status').innerHTML=summary(bag.length)
 }
-$('#list').onclick=e=>{let p=items.find(p=>p.code===e.target.dataset.id);if(p&&bag.length<4){bag.push(p);render()}}
+$('#list').onclick=e=>{let p=items.find(p=>p.code===e.target.dataset.id);if(p&&bag.length<5){bag.push(p);render()}}
 $('#query').oninput=()=>{limit=12;render()};$('#more').onclick=()=>{limit+=12;render()};
 function review(){
 $('#lines').innerHTML=bag.map((p,i)=>'<div class="row"><span dir="ltr">'+label(p)+'</span><button data-i="'+i+'">Retirer</button></div>').join('');
@@ -74,6 +75,6 @@ $('#lines').onclick=e=>{if(e.target.dataset.i===undefined)return;bag.splice(+e.t
 $('#review').onclick=()=>{review();$('dialog').showModal()};$('#close').onclick=()=>$('dialog').close();
 const langLink=$('.lang')
 langLink.onclick=()=>{try{sessionStorage.setItem('marvelliLang',JSON.stringify({cat,limit,q:$('#query').value,ids:bag.map(p=>p.code)}))}catch{}}
-try{const saved=JSON.parse(sessionStorage.getItem('marvelliLang'));sessionStorage.removeItem('marvelliLang');if(saved){cat=saved.cat;limit=saved.limit;$('#query').value=saved.q;bag=saved.ids.map(id=>items.find(p=>p.code===id)).filter(Boolean).slice(0,4)}}catch{}
+try{const saved=JSON.parse(sessionStorage.getItem('marvelliLang'));sessionStorage.removeItem('marvelliLang');if(saved){cat=saved.cat;limit=saved.limit;$('#query').value=saved.q;bag=saved.ids.map(id=>items.find(p=>p.code===id)).filter(Boolean).slice(0,5)}}catch{}
 render()
 </script></html>
