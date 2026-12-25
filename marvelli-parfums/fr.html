@@ -10,10 +10,22 @@ main{padding-top:30px}h2,h3,p{margin:0}.head a,footer a,.link{color:var(--g);tex
 @media(max-width:760px){nav a[href="#visit"]{display:none}nav{gap:9px}.brand{font-size:15px}.brand img{width:29px}nav a:first-child{padding:5px 8px}html[lang=fr] .cta{font-size:13px;gap:6px;padding:9px}html[lang=fr] .head h2{font-size:17px}html[lang=fr] .head a{font-size:12px}html[lang=fr] .actions{gap:3px}html[lang=fr] .item a{padding:8px 10px}html[lang=fr] .tabs button{font-size:13px}html[lang=fr] .bar button{padding:8px}html[lang=fr] .item .row{flex-wrap:wrap}}
 @media(max-width:365px){header{width:96%;gap:4px}.brand{font-size:13px;gap:4px}nav{font-size:12px}html[lang=fr] h1{font-size:30px}}
 #status,#total{line-height:1.5}#status strong,#total strong{font-size:18px;color:#291b14;display:block}#status small,#total small{display:block;color:#146249;font-weight:bold;font-size:13px}#status del,#total del{font-size:13px;color:#736253;font-weight:400;margin-inline-end:6px}.bar{border-top:1px solid #dfd7c9}body{padding-bottom:135px}@media(max-width:410px){.bar .dark{font-size:12px;padding:10px 8px}.bar>div{gap:4px}#status strong{font-size:16px}}
+
+.item .row:last-child{flex-wrap:wrap;gap:12px}
+.item .row b{font-size:21px;line-height:1.3;white-space:nowrap}
+.prices b{font-size:25px}
+.actions,html[lang=fr] .actions{gap:9px}
+.actions button,.actions a,html[lang=fr] .actions a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 14px;border-radius:7px;color:white;font-size:16px;font-weight:700;white-space:nowrap}
+.actions button{background:#101010}
+.actions a,#send{background:#08794b}
+.actions button:disabled{background:#e6e1da;color:#59534e}
+.actions button:active,.actions a:active{transform:translateY(1px)}
+@media(max-width:760px){.prices b{font-size:21px}.prices{font-size:15px}.item .row b{font-size:20px}.actions button,.actions a,html[lang=fr] .actions a{padding:8px 10px}}
+@media(max-width:440px){.item .row:last-child{display:grid;grid-template-columns:1fr;gap:10px}.actions{display:grid;grid-template-columns:1fr 1fr}.actions button,.actions a,html[lang=fr] .actions a{padding:8px 2px}}
 </style>
 <div class="note">Maquette non officielle</div>
-<header><div class="brand"><img src="logo.webp" alt=""> <div>MARVELLI<small>PARFUMS</small></div></div><nav><a href="https://wa.me/212783110162">WhatsApp</a><a href="#visit">Adresse</a><a class="lang" lang="ar" href="index.html">العربية</a></nav></header>
-<section class="hero"><div><div class="copy"><div class="gold" dir="ltr" style="text-align:left">MARVELLI · RABAT</div><h1>Choisissez votre parfum</h1><div class="prices"><span>1 parfum à <b>59</b> DH</span><span>4 parfums à <b>199</b> DH</span></div><a class="cta" href="#catalog">Voir les parfums <span>↓</span></a></div><div class="stage"><img src="elegance.webp" alt="Marvelli Élégance"><i></i></div></div></section>
+<header><div class="brand"><img src="logo.webp" alt=""> <div>MARVELLI<small>PARFUMS</small></div></div><nav><a href="#visit">Adresse</a><a class="lang" lang="ar" href="index.html">العربية</a></nav></header>
+<section class="hero"><div><div class="copy"><div class="gold" dir="ltr" style="text-align:left">MARVELLI · RABAT</div><h1>Choisissez vos parfums</h1><div class="prices"><span>1 parfum à <b>59</b> DH</span><span>4 parfums à <b>199</b> DH</span></div><a class="cta" href="#catalog">Voir les parfums <span>↓</span></a></div><div class="stage"><img src="elegance.webp" alt="Marvelli Élégance"><i></i></div></div></section>
 <main id="catalog"><div class="head"><h2>Nos parfums</h2><a href="catalogue.webp" target="_blank">Voir le catalogue ↗</a></div>
 <div class="filters"><div class="tabs"></div><input id="query" type="search" aria-label="Rechercher" placeholder="Nom ou code du parfum…"></div>
 <div id="list"></div><button id="more" class="more outline">Voir plus de parfums ↓</button>
