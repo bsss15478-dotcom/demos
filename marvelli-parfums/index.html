@@ -9,6 +9,7 @@ main{padding-top:30px}h2,h3,p{margin:0}.head a,footer a,.link{color:var(--g);tex
 :lang(fr) nav{direction:ltr}html[lang=fr] .copy{padding-inline:0 3%}html[lang=fr] h1{font-family:s,Georgia,serif;line-height:1.04;font-size:clamp(36px,5vw,64px)}html[lang=fr] .prices{gap:4px 16px}
 @media(max-width:760px){nav a[href="#visit"]{display:none}nav{gap:9px}.brand{font-size:15px}.brand img{width:29px}nav a:first-child{padding:5px 8px}html[lang=fr] .cta{font-size:13px;gap:6px;padding:9px}html[lang=fr] .head h2{font-size:17px}html[lang=fr] .head a{font-size:12px}html[lang=fr] .actions{gap:3px}html[lang=fr] .item a{padding:8px 10px}html[lang=fr] .tabs button{font-size:13px}html[lang=fr] .bar button{padding:8px}html[lang=fr] .item .row{flex-wrap:wrap}}
 @media(max-width:365px){header{width:96%;gap:4px}.brand{font-size:13px;gap:4px}nav{font-size:12px}html[lang=fr] h1{font-size:30px}}
+#status,#total{line-height:1.5}#status strong,#total strong{font-size:18px;color:#291b14;display:block}#status small,#total small{display:block;color:#146249;font-weight:bold;font-size:13px}#status del,#total del{font-size:13px;color:#736253;font-weight:400;margin-inline-end:6px}.bar{border-top:1px solid #dfd7c9}body{padding-bottom:135px}@media(max-width:410px){.bar .dark{font-size:12px;padding:10px 8px}.bar>div{gap:4px}#status strong{font-size:16px}}
 </style>
 <div class="note">معاينة تجريبية غير رسمية</div>
 <header><div class="brand"><img src="logo.webp" alt=""> <div>MARVELLI<small>PARFUMS</small></div></div><nav><a href="https://wa.me/212783110162">واتساب</a><a href="#visit">العنوان</a><a class="lang" lang="fr" href="fr.html">Français</a></nav></header>
@@ -16,7 +17,7 @@ main{padding-top:30px}h2,h3,p{margin:0}.head a,footer a,.link{color:var(--g);tex
 <main id="catalog"><div class="head"><h2>كتالوج العطور</h2><a href="catalogue.webp" target="_blank">صورة الكتالوج ↗</a></div>
 <div class="filters"><div class="tabs"></div><input id="query" type="search" aria-label="البحث" placeholder="قلّب بالاسم ولا بالكود…"></div>
 <div id="list"></div><button id="more" class="more outline">شوف عطور أخرى ↓</button>
-<aside>شفتي عرض 3 عطور بـ170 درهم والرابع هدية؟ <a class="link" href="https://wa.me/212783110162?text=السلام%20عليكم،%20واش%20عرض%203%20عطور%20بـ170%20درهم%20والرابع%20هدية%20مازال%20متوفر%20فستاند%20Les%20Orangers؟">سول واش مازال متوفر فالستاند</a></aside>
+
 </main><footer id="visit"><div><b>Marvelli Parfums · الرباط</b><p dir="ltr">Centre commercial Les Orangers<br>Rue Ghazali, Rabat 10000</p></div><a href="https://instagram.com/marvelli.parfums/" dir="ltr">@marvelli.parfums</a><a dir="ltr" href="tel:+212783110162">07 83 11 01 62</a></footer>
 <div class="bar" hidden><div><span id="status" aria-live="polite"></span><button id="review" class="dark">راجع الطلب</button></div></div>
 <dialog><div class="head"><h2>الطلب ديالك</h2><button id="close" aria-label="سد النافذة" style="font-size:26px">×</button></div><div id="lines"></div><div id="total"></div><a class="dark" id="send">كمّل الطلب فواتساب</a></dialog>
@@ -28,20 +29,27 @@ add('H',70,"Armani · Aqua Di Gio|Armani · Aqua Di Gio Profumo|Armani · Code|A
 add('U',125,"D. Gabbana · The One Layl Malaki|Xerjoff · Erba Pura|Initio · Oud for Greatness|Louis Vuitton · Imagination|Louis Vuitton · Ombre Nomade|Kirke · Tiziana Terenzi|Nishane · Hacivat|Orto Parisi · Terroni|Tom Ford · Ombre Leather|Tom Ford · Tobacco Vanille|Tom Ford · Noir|Madawi · Arabian Oud|Bianco Latte|Bois Talisman|Bois Impérial|J.P. Gaultier · Le Male Elixir Absolu|Althaïr · Marly")
 let cat='A',limit=12,bag=[];
 const norm=v=>v.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g,''),wa=v=>'https://wa.me/212783110162?text='+encodeURIComponent(v),label=p=>p.code+'  '+p.name;
-const msg=arr=>wa('السلام عليكم، بغيت نطلب من Marvelli Parfums\n'+arr.map(label).join('\n')+'\nواش متوفر؟ ممكن تأكدو ليا الثمن؟')
+const prices=[0,59,118,177,199],fr=document.documentElement.lang==='fr',unit=fr?' DH':' درهم';
+function summary(n){
+ if(!n)return '';
+ const count=fr?'Sélection ':'الاختيارات ';
+ const sale=n===4;
+ return count+n+' / 4<strong>'+(fr?'Total ':'المجموع ')+(sale?'<del>'+236+unit+'</del>':'')+prices[n]+unit+'</strong>'+(sale?'<small>'+(fr?'Économie de 37 DH':'وفّرت 37 درهم')+'</small>':'')
+}
+const msg=arr=>wa('السلام عليكم، بغيت نطلب من Marvelli Parfums\n'+arr.map(label).join('\n')+'\n'+(fr?'Total des parfums : ':'مجموع العطور: ')+prices[arr.length]+unit+'\nواش متوفر؟ ممكن تأكدو ليا الثمن؟')
 for(const [k,v] of Object.entries(cats)){let b=document.createElement('button');b.textContent=v;b.dataset.k=k;b.onclick=()=>{cat=k;limit=12;render()};$('.tabs').append(b)}
 function render(){
 document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===cat))
 let q=$('#query').value.trim(),result=items.filter(p=>(cat==='A'||p.k===cat)&&(!q||norm(q)&&norm(label(p)).includes(norm(q))));
 if(cat==='A'&&!q){let first=['F-06','H-78','U-134','F-48','H-72','U-128'];result.sort((a,b)=>(first.includes(a.code)?first.indexOf(a.code):99)-(first.includes(b.code)?first.indexOf(b.code):99))}
 $('#list').innerHTML=result.slice(0,limit).map(p=>'<article class="item"><div class="row"><span class="kind">'+cats[p.k]+'</span><span dir="ltr" class="code">'+p.code+'</span></div><h3 dir="ltr">'+p.name+'</h3><div class="row"><b>59 درهم</b><div class="actions"><button data-id="'+p.code+'" '+(bag.length===4?'disabled':'')+'>＋ زيد للطلب</button><a href="'+msg([p])+'">طلب فواتساب</a></div></div></article>').join('')||'<p>ما لقيناش هاد العطر. جرّب الكود أو اختار الكل.</p>';
-$('#more').hidden=result.length<=limit;$('.bar').hidden=!bag.length;$('#status').textContent='الاختيارات '+bag.length+' / 4'+(bag.length===4?' · 199 درهم':'')
+$('#more').hidden=result.length<=limit;$('.bar').hidden=!bag.length;$('#status').innerHTML=summary(bag.length)
 }
 $('#list').onclick=e=>{let p=items.find(p=>p.code===e.target.dataset.id);if(p&&bag.length<4){bag.push(p);render()}}
 $('#query').oninput=()=>{limit=12;render()};$('#more').onclick=()=>{limit+=12;render()};
 function review(){
 $('#lines').innerHTML=bag.map((p,i)=>'<div class="row"><span dir="ltr">'+label(p)+'</span><button data-i="'+i+'">حيد</button></div>').join('');
-$('#total').textContent=bag.length===4?'4 عطور بـ199 درهم':bag.length===1?'عطر واحد بـ59 درهم':'الثمن في واتساب';$('#send').href=msg(bag)
+$('#total').innerHTML=summary(bag.length);$('#send').href=msg(bag)
 }
 $('#lines').onclick=e=>{if(e.target.dataset.i===undefined)return;bag.splice(+e.target.dataset.i,1);render();if(bag.length)review();else $('dialog').close()}
 $('#review').onclick=()=>{review();$('dialog').showModal()};$('#close').onclick=()=>$('dialog').close();
