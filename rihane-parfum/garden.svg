@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs>
+<linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#f4cc9a"/><stop offset="1" stop-color="#c96b41"/></linearGradient>
+<linearGradient id="metal"><stop stop-color="#522712"/><stop offset=".12" stop-color="#dba24b"/><stop offset=".25" stop-color="#fff0b3"/><stop offset=".53" stop-color="#c58d40"/><stop offset=".8" stop-color="#723b19"/><stop offset="1" stop-color="#ffc979"/></linearGradient>
+<linearGradient id="liquid" x2=".92" y2=".4"><stop stop-color="#472210"/><stop offset=".15" stop-color="#9f4213"/><stop offset=".45" stop-color="#d97017"/><stop offset=".7" stop-color="#ffb433"/><stop offset="1" stop-color="#87340b"/></linearGradient>
+<linearGradient id="leaf" x2=".7" y2="1"><stop stop-color="#718154"/><stop offset=".5" stop-color="#445a3b"/><stop offset=".52" stop-color="#294733"/><stop offset="1" stop-color="#152e22"/></linearGradient>
+<linearGradient id="glas"><stop stop-color="#592610"/><stop offset=".055" stop-color="#ffdb8a"/><stop offset=".12" stop-color="#ffeac5" stop-opacity=".6"/><stop offset=".3" stop-color="#fff8cb" stop-opacity=".3"/><stop offset=".8" stop-color="#c36022" stop-opacity=".4"/><stop offset=".94" stop-color="#ffdf8e"/><stop offset="1" stop-color="#622810"/></linearGradient>
+<path id="l" d="M0 0Q25 -49 106 -16Q48 20 0 0" fill="url(#leaf)"/>
+<g id="branch"><path d="M0 0Q15 -181 118 -313" fill="none" stroke="#403d21" stroke-width="4"/><use href="#l" transform="translate(16 -93) rotate(-16)"/><use href="#l" transform="translate(20 -110) rotate(-115)"/><use href="#l" transform="translate(42 -179) rotate(-14)"/><use href="#l" transform="translate(49 -187) rotate(-98)"/><use href="#l" transform="translate(79 -253) rotate(-10) scale(.86)"/><use href="#l" transform="translate(88 -267) rotate(-93) scale(.8)"/><use href="#l" transform="translate(107 -298) rotate(-49) scale(.86)"/></g>
+<g id="blossom"><g fill="#fff7dc"><ellipse cy="-15" rx="10" ry="17"/><ellipse cy="-15" rx="10" ry="17" transform="rotate(72)"/><ellipse cy="-15" rx="10" ry="17" transform="rotate(144)"/><ellipse cy="-15" rx="10" ry="17" transform="rotate(216)"/><ellipse cy="-15" rx="10" ry="17" transform="rotate(288)"/></g><circle r="7" fill="#db8d27"/></g>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="3" stitchTiles="stitch"/></filter>
+<pattern id="grooves" width="5" height="4" patternUnits="userSpaceOnUse"><rect width="2" height="4" fill="#170e09" opacity=".36"/></pattern>
+</defs>
+<rect width="600" height="600" fill="#96472e"/><path d="M56 510V257A244 244 0 0 1 544 257V510Z" fill="url(#sky)"/>
+<circle cx="222" cy="194" r="123" fill="#ffe1a3"/>
+<path fill="#cd7549" d="M56 345L140 309L180 321L257 281L323 310L445 242L544 278V500H56Z"/>
+<path fill="#ac4e30" d="M56 354H112V266H128V239L134 210L140 239V266H155V369H207V347H412V322H520V402H544V510H56Z"/>
+<rect y="472" width="600" height="128" fill="#e4ab75"/><path d="M0 600V520L600 481V600" fill="#ca7f52"/>
+<use href="#branch" transform="translate(161 510) scale(-1 1) rotate(-2)"/><use href="#branch" transform="translate(397 520) rotate(4) scale(1.2)"/>
+<ellipse cx="251" cy="508" rx="216" ry="24" fill="#63260f" opacity=".51"/>
+<rect x="265" y="208" width="70" height="58" fill="url(#metal)"/><rect x="241" y="141" width="118" height="82" rx="9" fill="#23241b"/><rect x="241" y="141" width="118" height="82" rx="9" fill="url(#grooves)"/><path d="M250 146H350M249 218H351" stroke="#bd9456" stroke-width="3"/>
+<rect x="182" y="247" width="236" height="268" rx="43" fill="url(#glas)" stroke="#612d18" stroke-width="3"/>
+<rect x="197" y="263" width="206" height="232" rx="33" fill="url(#liquid)" stroke="#ffdf9e" stroke-width="4"/>
+<path d="M193 465V290Q193 256 231 256H363M409 328V451" stroke="#fff2c5" stroke-width="4" fill="none"/>
+<rect x="219" y="315" width="162" height="126" fill="#fcf0d6"/><rect x="225" y="321" width="150" height="114" fill="none" stroke="#b5915d"/>
+<text x="300" y="395" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="64" fill="#263c29">R</text><path d="M275 413H325" stroke="#af6936"/>
+<use href="#l" transform="translate(383 520) rotate(-25) scale(1.5)"/><use href="#l" transform="translate(404 519) rotate(21) scale(1.4)"/><use href="#blossom" transform="translate(420 496) rotate(-24) scale(1.2)"/><use href="#blossom" transform="translate(377 522) scale(.72)"/><use href="#blossom" transform="translate(103 391) scale(.88)"/>
+<rect width="600" height="600" filter="url(#grain)" opacity=".12" style="mix-blend-mode:multiply"/>
+</svg>
