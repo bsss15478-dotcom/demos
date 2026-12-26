@@ -27,12 +27,13 @@ main{padding-top:30px}h2,h3,p{margin:0}.head a,footer a,.link{color:var(--g);tex
 .stage .offer img{width:100%;max-width:100%;height:auto;clip-path:none}
 @media(max-width:760px){.stage .offer{width:100%;max-width:172px;border-radius:8px}.stage .offer img{width:100%}}
 .prices small{display:block;font-size:13px;color:#ecc58b;line-height:1.4}
+.shot{position:relative;background:white;display:grid;place-items:center;border-radius:7px;padding:5px}.tile{display:block;width:min(100%,190px);aspect-ratio:1;background-size:500% 500%;background-repeat:no-repeat}.shot .pic{position:absolute;inset:0;width:100%;height:100%;margin:0;object-fit:contain;background:white}.caption{font-size:12px;color:#705b45;text-align:center;margin:4px 0 9px}.refnote{font-size:14px;margin:8px 0;color:#64482f}
 </style>
 <div class="note">معاينة تجريبية غير رسمية</div>
 <header><div class="brand"><img src="logo.webp" alt=""> <div>MARVELLI<small>PARFUMS</small></div></div><nav><a href="#visit">العنوان</a><a class="lang" lang="fr" href="fr.html">Français</a></nav></header>
 <section class="hero"><div><div class="copy"><div class="gold" dir="ltr" style="text-align:right">MARVELLI · RABAT</div><h1>اختار العطور ديالك</h1><div class="prices"><span>عطر واحد بـ <b>59</b> درهم</span><span>5 عطور بـ <b>249</b> درهم<small>التوصيل فابور</small></span></div><a class="cta" href="#catalog">تصفّح العطور <span>↓</span></a></div><div class="stage"><a class="offer" href="coffret.webp" target="_blank"><img src="coffret.webp" width="640" height="853" alt="كوفري 5 عطور 30ml بـ 249 درهم مع التوصيل فابور"></a><i></i></div></div></section>
 <main id="catalog"><div class="head"><h2>كتالوج العطور</h2><a href="catalogue.webp?v=2" target="_blank">صورة الكتالوج ↗</a></div>
-<div class="filters"><div class="tabs"></div><input id="query" type="search" aria-label="البحث" placeholder="قلّب بالاسم ولا بالكود…"></div>
+<p class="refnote">الصور باش تتعرّف على مرجع العطر. القنينة اللي كتبيع مارفيلي تقدر تكون مختلفة.</p><div class="filters"><div class="tabs"></div><input id="query" type="search" aria-label="البحث" placeholder="قلّب بالاسم ولا بالكود…"></div>
 <div id="list"></div><button id="more" class="more outline">شوف عطور أخرى ↓</button>
 
 </main><footer id="visit"><div><b>Marvelli Parfums · الرباط</b><p dir="ltr">Centre commercial Les Orangers<br>Rue Ghazali, Rabat 10000</p></div><a href="https://instagram.com/marvelli.parfums/" dir="ltr">@marvelli.parfums</a><a dir="ltr" href="tel:+212783110162">07 83 11 01 62</a></footer>
@@ -45,7 +46,13 @@ add('F',1,"Armani · My Way|Armani · Si|Armani · Si Passione|Armani · Si Pass
 add('H',70,"Armani · Aqua Di Gio|Armani · Aqua Di Gio Profumo|Armani · Code|Armani · Stronger with You Intensely|Carolina H. · Bad Boy|Dior · Homme 2020|Dior · Homme Intense|Dior · Fahrenheit|Dior · Sauvage|Dior · Sauvage Elixir|Azzaro · Wanted|Azzaro · The Most Wanted|Chanel · Allure Sport Extreme|Chanel · Bleu|D. Gabbana · K|D. Gabbana · Light Blue|D. Gabbana · The One EDP Intense|Creed · Aventus|Creed · Aventus Absolu|Mont Blanc · Explorer Platinum|Valentino · Uomo|Valentino · Born In Roma|Versace · Eros|Versace · Eros Energy|Gucci · Guilty Black|Givenchy · Gentleman Society|Gisada · Ambassadeur|Hermès · Terre d'Hermès|Viktor & Rolf · Spice Bomb Extreme|Hugo Boss · Boss Bottled|Hugo Boss · Boss The Scent|Hugo Boss · Hugo Boss|J.P. Gaultier · Le Beau|J.P. Gaultier · Le Beau Paradise|J.P. Gaultier · Le Male|J.P. Gaultier · Le Male Elixir|Lacoste · Blanc|Lacoste · Noir|Paco Rabanne · Black XS|Paco Rabanne · Invictus|Paco Rabanne · One Million|Paco Rabanne · One Million Lucky|Paco Rabanne · One Million Elixir|Paco Rabanne · Phantom|Paco Rabanne · Golden Oud|Y.S.L · La Nuit de L'Homme|Y.S.L · Y|Y.S.L · MYSLF|Ralph Lauren · Polo Blue")
 add('U',125,"D. Gabbana · The One Layl Malaki|Xerjoff · Erba Pura|Initio · Oud for Greatness|Louis Vuitton · Imagination|Louis Vuitton · Ombre Nomade|Kirke · Tiziana Terenzi|Nishane · Hacivat|Orto Parisi · Terroni|Tom Ford · Ombre Leather|Tom Ford · Tobacco Vanille|Tom Ford · Noir|Madawi · Arabian Oud|Bianco Latte|Bois Talisman|Bois Impérial|J.P. Gaultier · Le Male Elixir Absolu|Althaïr · Marly")
 const pics=['H-105', 'F-01', 'U-137', 'U-139', 'F-18', 'F-07', 'F-06', 'H-81', 'H-71', 'H-103', 'F-32', 'H-78', 'H-102'];
-const noPic='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><g fill="none" stroke="#b59a6e" stroke-width="3"><rect x="70" y="65" width="60" height="85" rx="10"/><rect x="87" y="42" width="26" height="23" rx="3"/></g><text x="100" y="180" text-anchor="middle" font-family="Arial" font-size="15" fill="#805421">الصورة قريبًا</text></svg>');
+function visual(p){
+ const j=items.indexOf(p),generic=['F-51','F-53','F-59','H-101'].includes(p.code);
+ const label=generic?(fr?'Exemple Marvelli · Flacon à confirmer':'مثال من مارفيلي · القنينة خاصها تأكيد'):(fr?'Photo de référence':'صورة مرجعية');
+ const tile='<span role="img" class="tile" aria-label="'+label+' · '+p.code+'" style="background-image:url(refs'+Math.floor(j/25)+'.webp);background-position:'+j%5*25+'% '+Math.floor(j%25/5)*25+'%"></span>';
+ const prior=pics.includes(p.code)?'<img class="pic" src="img/'+p.code+'.webp?v=2" loading="lazy" alt="'+p.name+'" onerror="this.remove()">':'';
+ return '<div class="shot">'+tile+prior+'</div><div class="caption">'+label+'</div>'
+}
 let cat='A',limit=12,bag=[];
 const norm=v=>v.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g,''),wa=v=>'https://wa.me/212783110162?text='+encodeURIComponent(v),label=p=>p.code+'  '+p.name;
 const prices=[0,59,118,177,236,249],fr=document.documentElement.lang==='fr',unit=fr?' DH':' درهم';
@@ -62,7 +69,7 @@ document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-presse
 let q=$('#query').value.trim(),result=items.filter(p=>(cat==='A'||p.k===cat)&&(!q||norm(q)&&norm(label(p)).includes(norm(q))));
 if(cat==='A'&&!q){let first=['F-06','H-78','U-134','F-48','H-72','U-128'];result.sort((a,b)=>(first.includes(a.code)?first.indexOf(a.code):99)-(first.includes(b.code)?first.indexOf(b.code):99))}
 if(cat==='A'&&!q)result.sort((a,b)=>pics.includes(b.code)-pics.includes(a.code));
-$('#list').innerHTML=result.slice(0,limit).map(p=>'<article class="item'+(pics.includes(p.code)?' has-pic':'')+'">'+'<img class="pic" src="img/'+p.code+'.webp'+(p.code==='H-78'?'?v=2':'')+'" alt="'+p.name+'" loading="lazy" onerror="this.onerror=null;this.src=noPic">'+'<div class="row"><span class="kind">'+cats[p.k]+'</span><span dir="ltr" class="code">'+p.code+'</span></div><h3 dir="ltr">'+p.name+'</h3><div class="row"><b>59 درهم</b><div class="actions"><button data-id="'+p.code+'" '+(bag.length===5?'disabled':'')+'>＋ زيد للطلب</button><a href="'+msg([p])+'">طلب فواتساب</a></div></div></article>').join('')||'<p>ما لقيناش هاد العطر. جرّب الكود أو اختار الكل.</p>';
+$('#list').innerHTML=result.slice(0,limit).map(p=>'<article class="item'+(pics.includes(p.code)?' has-pic':'')+'">'+visual(p)+'<div class="row"><span class="kind">'+cats[p.k]+'</span><span dir="ltr" class="code">'+p.code+'</span></div><h3 dir="ltr">'+p.name+'</h3><div class="row"><b>59 درهم</b><div class="actions"><button data-id="'+p.code+'" '+(bag.length===5?'disabled':'')+'>＋ زيد للطلب</button><a href="'+msg([p])+'">طلب فواتساب</a></div></div></article>').join('')||'<p>ما لقيناش هاد العطر. جرّب الكود أو اختار الكل.</p>';
 $('#more').hidden=result.length<=limit;$('.bar').hidden=!bag.length;$('#status').innerHTML=summary(bag.length)
 }
 $('#list').onclick=e=>{let p=items.find(p=>p.code===e.target.dataset.id);if(p&&bag.length<5){bag.push(p);render()}}
