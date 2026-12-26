@@ -1,0 +1,118 @@
+<!doctype html><html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10100f"><meta name="robots" content="noindex"><title>Novaro Store — Collection Privée & Nitro</title>
+<link rel="preload" href="5050.webp" as="image">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbfaf7;color:#1c1b19;font:15px/1.55 Arial,sans-serif;--ink:#131310;--line:#ddd9d1}button,input,a{font:inherit;color:inherit;text-decoration:none;border:0;background:none;padding:0;cursor:pointer;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:2px solid #c38640;outline-offset:3px}button{transition:background .25s,color .25s}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}header,nav,.flex,.inline,.actions,.buy,.filters,footer,.ctrl,.qty,.mediaNav{display:flex;align-items:center;gap:14px}header,.flex,footer,.mediaNav{justify-content:space-between}
+header{height:76px;background:#10100f;color:white;padding:0 5%;position:relative;z-index:3;direction:ltr}header img{display:block;width:147px;mix-blend-mode:screen}header>a{position:absolute;left:50%;transform:translateX(-50%)}header button,header nav a{min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px}nav{gap:28px;font-size:14px}.actions{gap:22px}.actions button{font-size:13px}#bagCount{display:grid;place-items:center;background:#eddbbf;color:#201b15;min-width:20px;height:20px;padding:0 4px;border-radius:50%;font-size:12px}
+.hero{isolation:isolate;position:relative;background:#24180e;color:white;overflow:hidden;height:clamp(510px,71svh,800px);direction:ltr;touch-action:pan-y}
+.scenes,.scene,.scene:after{position:absolute;inset:0}.scenes{z-index:-1;transform:translateY(var(--scroll,0px))}.scene{background:#281c12;opacity:0;transition:opacity .8s}.scene:nth-child(2){background:#33231c}.scene:nth-child(3){background:#382414}.scene img{position:absolute;height:114%;width:66%;right:0;top:-7%;object-fit:cover;object-position:center 51%;mask-image:linear-gradient(90deg,transparent,#000 31%)}.scene:after{content:'';background:linear-gradient(90deg,#100c08a8,transparent 70%),linear-gradient(transparent 70%,#130e095e)}.scene.on{opacity:1}
+.copy{position:absolute;left:7%;bottom:23%;max-width:60%}.tiny,.category,.filters button,.index{font:600 11px/1.6 Arial;letter-spacing:2px;text-transform:uppercase}.tiny{color:#ead3ae;display:flex;align-items:center;gap:13px}.tiny:before{content:'';width:33px;height:1px;background:currentColor}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font:normal 56px/1 Georgia,serif;letter-spacing:-.05em}h1{font-size:clamp(80px,8.4vw,150px);margin:23px 0 36px;line-height:.95}h1 i{display:block;font-weight:normal;color:#ffe0b0}.buy{padding:16px 23px;background:var(--ink);color:white;min-height:52px;justify-content:center;font-weight:bold;font-size:14px;gap:22px}.buy:hover{background:#503d2e}.hero .buy{background:#fffbf2;color:#191511;width:max-content}.hero .buy:hover{background:#f4d3a0}.ctrl{position:absolute;bottom:6%;left:7%;right:5%;gap:12px}.ctrl button,.round{display:grid;place-items:center;border:1px solid #ffffff80;width:42px;height:42px;border-radius:50%}.ctrl button:hover{background:#ffffff30}.ctrl .space{flex:1}.rail{height:2px;width:clamp(86px,14vw,250px);background:#ffffff50}.rail div{height:100%;width:33.333%;background:white;transition:transform .65s}.index{letter-spacing:1px}.ctrl #pause{border:none;width:32px}
+main{padding:62px 5% 80px;max-width:1650px;margin:auto}h2{font-size:clamp(40px,4.4vw,70px)}.searchBtn{border-bottom:1px solid;padding:9px 0;font-size:14px;display:flex;align-items:center;gap:10px}.filters{gap:26px;margin:24px 0 28px;border-bottom:1px solid var(--line)}.filters button{padding:12px 0;letter-spacing:1.3px;color:#69655f;border-bottom:2px solid transparent;margin-bottom:-1px}.filters [aria-pressed=true]{color:#161615;border-color:currentColor}input{background:#fff;border:1px solid #d9d3c9;padding:13px;width:100%;margin:16px 0 0;font-size:16px;cursor:text;border-radius:0}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 18px}.product{position:relative;min-width:0}.view{width:100%;text-align:start;display:block}.image{display:block;overflow:hidden;background:#efede8;aspect-ratio: .92;position:relative}.image img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;display:block;transition:transform .65s}.view:hover img{transform:scale(1.07)}.quick{position:absolute;inset-inline-end:12px;bottom:11px;width:41px;height:41px;background:#fff;border-radius:50%;font-size:23px;line-height:1}.quick:hover,.quick.picked{color:white;background:#191916}.category{color:#69645d;letter-spacing:1.3px;display:block;font-size:10px;margin:14px 0 3px}.name{display:block;font:26px Georgia;letter-spacing:-.04em}.frame{position:relative}.note{margin:30px 0 0;color:#685e52;font-size:14px}.viewName{text-align:start;width:100%}
+footer{background:#161513;padding:42px 5%;color:#faf2e5;flex-wrap:wrap;font-size:14px}footer img{width:148px}footer a{padding:9px 0;border-bottom:1px solid #ffffff55}
+dialog{color:inherit;border:0;background:#fcfaf6;padding:0;max-height:94svh;max-width:100%;width:462px;overscroll-behavior:contain}dialog::backdrop{background:#100e0baa}body:has(dialog[open]){overflow:hidden}.round{border-color:#cfc9c0;width:40px;height:40px;flex:none;font-size:24px}.close{background:#fff;position:absolute;top:13px;inset-inline-end:13px;z-index:2}.preview{background:#ede9e4;text-align:center}.preview img{display:block;width:100%;height:min(46svh,430px);object-fit:contain;mix-blend-mode:multiply}.mediaNav{padding:10px 22px 0;direction:ltr}.info{padding:16px 24px 26px}.info h3{margin:5px 0 12px;font-size:39px}.info p,#cart p{font-size:14px;color:#655e55;margin-bottom:16px}.info .category{margin-top:0}.info .buy,#cart .buy{width:100%}.info a{display:block;text-align:center;margin-top:14px;text-decoration:underline;text-underline-offset:4px;font-size:14px}
+#cart{margin:0 0 0 auto;max-height:none;height:100dvh;padding:26px;max-width:100vw}#cart h2{font-size:36px}#items{margin:22px 0;border-top:1px solid var(--line)}.item{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding:16px 0}.item img{width:23%;mix-blend-mode:multiply}.item>div{flex:1}.item .name{font-size:22px}.qty{margin-top:10px;gap:7px}.qty button{width:35px;height:35px;background:#eeeae3;font-size:19px}.qty span{min-width:26px;text-align:center}.item .del{margin-inline-start:auto;background:none;font-size:14px}#cart label{display:block;margin:12px 0 18px}#cart input{margin-top:6px}.empty{margin-top:36px}.empty .buy{margin:20px 0}#snack{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#201d18;color:white;padding:14px 20px;min-width:min(345px,90vw);box-shadow:0 5px 20px #0002;z-index:5}#snack button{text-decoration:underline;text-underline-offset:4px}#snack[hidden],.mediaNav[hidden]{display:none}
+[dir=rtl] :is(h2,.tiny,.filters button){font-family:Arial;letter-spacing:0;line-height:1.4}[dir=rtl] h2{font-size:34px}[dir=rtl] .tiny,[dir=rtl] .filters button{font-size:14px}
+@media(min-width:1500px){.scene img{object-fit:contain;object-position:70% center;mask-image:linear-gradient(90deg,transparent 4%,black 29%,black 73%,transparent 97%)}}
+@media(max-width:980px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}nav a{display:none!important}}
+@media(max-width:760px){
+header{height:62px}header img{width:116px}.actions{gap:14px}header nav button{font-size:0;gap:0}.hero{height:clamp(460px,calc(97vw + 136px),675px)}.scene img{width:100%;height:auto;top:0;mask-image:linear-gradient(black 62%,transparent 99%)}.scene:after{background:linear-gradient(0deg,#120c08aa,transparent 55%)}.copy{left:6%;bottom:15%;max-width:94%}.tiny{font-size:10px;letter-spacing:1.9px}h1{font-size:clamp(46px,12.8vw,80px);margin:10px 0 22px;white-space:nowrap}h1 i{display:inline}.ctrl{bottom:3%;left:6%;right:6%;gap:8px}.ctrl button{width:37px;height:37px}.hero .buy{min-height:44px;padding:12px 17px;font-size:13px}.rail{width:74px}main{padding:32px 4.6% 45px}.searchBtn span{display:none}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 10px}.filters{gap:17px;margin:12px 0 18px}.filters button{font-size:10px;letter-spacing:.8px}.category{font-size:9px;letter-spacing:1px;margin:10px 0 3px}.name{font-size:21px}.quick{width:35px;height:35px;bottom:6px;inset-inline-end:6px;font-size:21px}.image{aspect-ratio:.86}.image img{object-fit:contain}footer{flex-direction:column;gap:5px;padding:30px}#cart{padding:20px}dialog{margin:auto auto 0;width:100%}.info{padding:13px 20px 22px}.info h3{font-size:32px}h2{font-size:37px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.scene.on img{animation:push 8s ease-out both}.hero.swap .copy{animation:lift .62s both}.product{animation:lift .55s both;animation-delay:var(--delay)}dialog[open]{animation:lift .3s both}#cart[open]{animation:slide .35s both}@keyframes push{from{transform:scale(1)}to{transform:scale(1.052)}}@keyframes lift{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@keyframes slide{from{transform:translateX(100%)}to{transform:none}}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(min-width:761px){.scene img{width:min(68%,max(560px,78svh),880px);object-fit:cover;mask-image:linear-gradient(90deg,transparent,#000 19%);object-position:center}.hero{background:#281c12}}@media(min-width:761px) and (max-width:1050px){h1{font-size:68px}.copy{left:4%}}@media(max-width:760px){.hero{height:clamp(460px,calc(97vw + 136px),840px)}}
+</style></head><body>
+<svg style="display:none"><symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 15H3L4 7ZM8 10V6a4 4 0 0 1 8 0v4"/></symbol><symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol><symbol id="glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></symbol></svg>
+<header><nav><button id="browse" aria-label="Catalogue"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h14"/></svg><span data-ar="العطور">Parfums</span></button><a href="https://www.instagram.com/novaro1.store/">Instagram</a></nav>
+<a href="#"><img src="novaro.webp" alt="Novaro — Beyond Ordinary"></a>
+<div class="actions"><button id="language">العربية</button><button id="openCart" aria-label="Panier"><svg><use href="#bag"/></svg><span id="bagCount">0</span></button></div></header>
+<section class="hero">
+<div class="scenes"><div class="scene on"><img src="5050.webp" fetchpriority="high" alt="Vani Mango"></div><div class="scene"><img src="5055.webp" alt="Princesse"></div><div class="scene"><img src="5100.webp" alt="Male Alpha"></div></div>
+<div class="copy"><div class="tiny">Collection Privée</div><h1>Vani <i>Mango</i></h1>
+<button id="discover" class="buy"><span data-ar="اكتشف العطر">Découvrir le parfum</span><svg><use href="#arrow"/></svg></button></div>
+<div class="ctrl"><span class="index" id="num">01</span><div class="rail"><div></div></div><span class="index">03</span><button id="pause" aria-label="Pause">Ⅱ</button><span class="space"></span><button id="prev" aria-label="Précédent"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button id="next" aria-label="Suivant"><svg><use href="#arrow"/></svg></button></div></section>
+<main id="catalog"><div class="flex"><h2 data-ar="مجموعة العطور">Les parfums</h2><button class="searchBtn" aria-label="Recherche"><svg><use href="#glass"/></svg><span data-ar="بحث">Rechercher</span></button></div>
+<input hidden type="search" id="search" placeholder="Rechercher un parfum" aria-label="Recherche">
+<div class="filters"><button data-ar="الكل">Tous</button><button>Collection Privée</button><button>Nitro</button></div>
+<div id="grid"></div><p class="note" data-ar="اختاري العطور اللي عجباتك وزيديها للسلة. المتجر كيأكد الثمن والتوفر عبر واتساب.">Ajoutez vos parfums au panier pour demander les prix et la disponibilité sur WhatsApp.</p></main>
+<footer><img src="novaro.webp" alt="Novaro"><a dir="ltr" href="https://www.instagram.com/novaro1.store/">@novaro1.store ↗</a><a dir="ltr" href="https://wa.me/212688406606">WhatsApp · 06 88 40 66 06 ↗</a></footer>
+<dialog id="detail"><button class="round close" aria-label="Fermer">×</button><div class="preview"><img alt=""></div><div class="mediaNav"><button class="round">‹</button><span></span><button class="round">›</button></div><div class="info"><small class="category"></small><h3 dir="ltr"></h3><p data-ar="الثمن والتوفر عند المتجر عبر واتساب.">Prix et disponibilité auprès de Novaro sur WhatsApp.</p><button class="buy" id="add"><svg><use href="#bag"/></svg><span data-ar="زيد للسلة">Ajouter au panier</span></button><a id="ask" data-ar="سول على هاد العطر">Demander le prix de ce parfum ↗</a></div></dialog>
+<dialog id="cart"><div class="flex"><h2 data-ar="السلة">Mon panier</h2><button class="round" aria-label="Fermer">×</button></div><div id="items"></div><div class="empty"><p data-ar="السلة خاوية دابا.">Votre panier est vide.</p><button class="buy" data-ar="اكتشف العطور">Explorer les parfums</button></div>
+<form><label><span data-ar="مدينة التوصيل (اختياري)">Ville de livraison (facultatif)</span><input id="city" dir="auto" maxlength="55" autocomplete="address-level2"></label><p data-ar="غادي تفتح دردشة واتساب برسالة فيها العطور والكميات. صيفطها باش تعرف الثمن والتوفر ومصاريف التوصيل.">Un message avec votre sélection s’ouvrira dans WhatsApp. Envoyez-le pour confirmer les prix, les stocks et la livraison.</p><button class="buy" data-ar="طلب عبر واتساب">Continuer sur WhatsApp ↗</button></form></dialog>
+<div class="flex" id="snack" hidden role="status"><span data-ar="تزاد للسلة">Ajouté au panier</span><button data-ar="شوف السلة">Voir le panier</button></div>
+<script>
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s));
+const products=[['Vani Mango',5022,5050],['Princesse',5026,5055],['Male Alpha',5037,5100],['Sabre Noir',5032],['Mady',5042],['Berabera',5046],['Nitro Red',5108],['Nitro Green',5112],['Nitro Blue',5117],['Nitro White',5120],['Nitro Black',5125]];
+const family=i=>i<6?'Collection Privée':'Dumont Paris',wa=t=>'https://wa.me/212688406606?text='+encodeURIComponent(t);
+const hero=$('.hero'),scenes=all('.scene'),detail=$('#detail'),cart=$('#cart'),search=$('#search'),filters=all('.filters button'),grid=$('#grid'),snack=$('#snack'),reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let ar=false,group=0,slide=0,current=0,photo=0,paused=reduce.matches,timer,notice,x,y,scheduled=false;
+const tr=(f,a)=>ar?a:f;
+function restart(){
+ clearTimeout(timer);$('#pause').textContent=paused?'▶':'Ⅱ';$('#pause').setAttribute('aria-label',paused?'Play':'Pause');
+ if(!paused&&!document.hidden&&!cart.open&&!detail.open&&scrollY<hero.offsetHeight)timer=setTimeout(()=>select(slide+1),6500)
+}
+function select(i){
+ slide=(i+3)%3;scenes.forEach((s,k)=>{s.classList.toggle('on',k===slide);s.setAttribute('aria-hidden',k!==slide)});
+ let names=['Vani <i>Mango</i>','<i>Princesse</i>','Male <i>Alpha</i>'];
+ $('h1').innerHTML=names[slide];$('#num').textContent='0'+(slide+1);$('.rail div').style.transform='translateX('+slide*100+'%)';
+ hero.classList.remove('swap');void hero.offsetWidth;hero.classList.add('swap');restart()
+}
+$('#prev').onclick=()=>select(slide-1);$('#next').onclick=()=>select(slide+1);$('#pause').onclick=()=>{paused=!paused;restart()};
+hero.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY;clearTimeout(timer)};
+hero.ontouchend=e=>{let p=e.changedTouches[0],d=p.clientX-x;if(Math.abs(d)>42&&Math.abs(d)>Math.abs(p.clientY-y))select(slide-Math.sign(d));else restart()};
+document.addEventListener('visibilitychange',restart);let visible=true;
+addEventListener('scroll',()=>{if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;let seen=scrollY<hero.offsetHeight;if(seen!==visible){visible=seen;restart()}if(visible&&!reduce.matches)hero.style.setProperty('--scroll',Math.min(35,scrollY*.09)+'px')})},{passive:true});
+let bag={};try{let old=JSON.parse(localStorage.getItem('novaro-v1')||'{}');products.forEach((p,i)=>{if(Number.isInteger(old[i])&&old[i]>0&&old[i]<=99)bag[i]=old[i]})}catch{}
+function sync(){
+ try{localStorage.setItem('novaro-v1',JSON.stringify(bag))}catch{}
+ $('#bagCount').textContent=Object.values(bag).reduce((s,n)=>s+n,0);
+ all('.quick').forEach(b=>{const n=bag[b.dataset.i];b.textContent=n?'✓':'+';b.classList.toggle('picked',!!n);b.setAttribute('aria-label',(n?tr('Voir panier','شوف السلة'):tr('Ajouter','زيد'))+' '+products[b.dataset.i][0])})
+}
+function add(i){
+ bag[i]=Math.min(99,(bag[i]||0)+1);sync();snack.hidden=false;clearTimeout(notice);notice=setTimeout(()=>snack.hidden=true,3200)
+}
+function render(){
+ filters.forEach((b,k)=>b.setAttribute('aria-pressed',k===group));grid.replaceChildren();
+ let q=search.value.toLowerCase().trim();
+ products.forEach(([name,pic],i)=>{
+ if(group&&group!==(i<6?1:2))return;
+ if(!(name+' '+family(i)).toLowerCase().includes(q))return;
+ const c=document.createElement('div');c.className='product';c.style.setProperty('--delay',Math.min(grid.children.length,5)*45+'ms');
+ c.innerHTML='<div class="frame"><button class="view" aria-label="'+name+'"><span class="image"><img loading="lazy" src="'+pic+'.webp" alt="'+name+'"></span></button><button class="quick" data-i="'+i+'">+</button></div><button class="viewName"><span class="category">'+family(i)+'</span><span class="name">'+name+'</span></button>';
+ c.querySelector('.view').onclick=c.querySelector('.viewName').onclick=()=>openProduct(i);
+ c.querySelector('.quick').onclick=()=>bag[i]?openBag():add(i);grid.append(c)
+ });
+ if(!grid.children.length)grid.textContent=tr('Aucun résultat.','ما لقينا حتى عطر.');sync()
+}
+function picture(){
+ let p=products[current],img=$('.preview img');img.src=p[photo+1]+'.webp';img.alt=p[0];$('.mediaNav').hidden=p.length<3;$('.mediaNav span').textContent=(photo+1)+' / 2'
+}
+function openProduct(i,featured=false){
+ current=i;photo=featured?1:0;let name=products[i][0];picture();$('.info .category').textContent=family(i);$('h3').textContent=name;
+ $('#ask').href=wa(tr('Bonjour Novaro, quel est le prix de '+name+' ? Est-il disponible ?','سلام Novaro، شحال الثمن ديال '+name+'؟ واش متوفر؟'));
+ detail.showModal();restart()
+}
+all('.mediaNav button').forEach(b=>b.onclick=()=>{photo=1-photo;picture()});
+$('#add').onclick=()=>{detail.close();add(current)};$('#discover').onclick=()=>openProduct(slide,true);
+function updateBag(){
+ let items=$('#items');items.replaceChildren();let ids=Object.keys(bag);$('.empty').hidden=!!ids.length;$('form').hidden=!ids.length;
+ ids.forEach(i=>{
+ let [name,pic]=products[i],row=document.createElement('div');row.className='item';
+ row.innerHTML='<img src="'+pic+'.webp" alt=""><div><span class="name">'+name+'</span><div class="qty" dir="ltr"><button aria-label="−" '+(bag[i]===1?'disabled':'')+'>−</button><span>'+bag[i]+'</span><button aria-label="+" '+(bag[i]>=99?'disabled':'')+'>+</button><button class="del">'+tr('Retirer','حذف')+'</button></div></div>';
+ const [minus,plus,remove]=row.querySelectorAll('button');minus.onclick=()=>{bag[i]--;updateBag()};plus.onclick=()=>{bag[i]++;updateBag()};remove.onclick=()=>{delete bag[i];updateBag()};items.append(row)
+ });sync()
+}
+function openBag(){snack.hidden=true;updateBag();cart.showModal();restart()}
+$('#openCart').onclick=$('#snack button').onclick=openBag;
+for(let d of [cart,detail]){d.querySelector('.round').onclick=()=>d.close();d.onclose=restart;d.onclick=e=>{if(e.target===d){let r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}}
+function message(){
+ let city=$('#city').value.trim();
+ return [tr('Bonjour Novaro, voici ma sélection :','سلام Novaro، بغيت نسول على هاد العطور'),...Object.entries(bag).map(([i,n])=>n+' × '+products[i][0]),city?tr('Ville : ','المدينة: ')+city:'',tr('Pouvez-vous confirmer les prix, les disponibilités et le total avec livraison ?','واش ممكن تأكدو ليا الأثمنة والتوفر والمجموع مع التوصيل؟')].filter(Boolean).join('\n')
+}
+$('form').onsubmit=e=>{e.preventDefault();if(Object.keys(bag).length)location.href=wa(message())};
+$('#browse').onclick=$('.empty button').onclick=()=>{if(cart.open)cart.close();$('#catalog').scrollIntoView()};
+filters.forEach((b,i)=>b.onclick=()=>{group=i;render()});
+$('.searchBtn').onclick=()=>{search.hidden=!search.hidden;if(search.hidden){search.value='';render()}else search.focus()};
+search.oninput=render;
+$('#language').onclick=()=>{ar=!ar;document.documentElement.dir=ar?'rtl':'ltr';document.documentElement.lang=ar?'ar':'fr';$('#language').textContent=ar?'FR':'العربية';search.placeholder=tr('Rechercher un parfum','قلب على عطر');all('[data-ar]').forEach(n=>{n.dataset.fr??=n.textContent;n.textContent=ar?n.dataset.ar:n.dataset.fr});render()};
+select(0);render()
+</script></body></html>
