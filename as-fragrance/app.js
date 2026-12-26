@@ -12,7 +12,7 @@ for(const [key,a,f] of [
 const query=$('search');query.placeholder=t('الاسم، الماركة أو الكود بحال M06','Nom, marque ou code, ex. M06');query.setAttribute('aria-label',query.placeholder);
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
 const selected=new Set();let volume=30,filter='',limit=12;
-try{let prev=JSON.parse(sessionStorage.getItem('as-pack1'));if(prev){volume=prev.volume===50?50:30;prev.ids.slice(0,4).forEach(i=>{if(list[i])selected.add(list[i])})}}catch{}
+try{let prev=JSON.parse(sessionStorage.getItem('as-pack1'));if(prev){volume=prev.volume===50?50:30;prev.ids.slice(0,4).forEach(i=>{const k=Number.isInteger(i)?i:list.findIndex(p=>p.code===i.code&&p.name===i.name);if(list[k])selected.add(k)})}}catch{}
 function btn(text,click){let b=document.createElement('button');b.textContent=text;b.onclick=click;return b}
 function mark(el,on){el.setAttribute('aria-pressed',String(on))}
 for(const [key,name] of [['',t('الكل','Tous')],['M',$('men').textContent],['W',$('women').textContent]]){
