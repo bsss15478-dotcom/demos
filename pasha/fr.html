@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#073e30">
+<title>PASHA | Parfums du Maroc</title><link rel="icon" href="logo.webp">
+<style>
+@font-face{font-family:n;src:url(Regular.woff);font-display:swap}
+@font-face{font-family:n;src:url(Bold.woff);font-weight:bold;font-display:swap}
+@font-face{font-family:g;src:url(CormorantGaramond_400Regular.ttf);font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#fdf9f2;color:#093a2c;font:16px/1.65 n,Arial,sans-serif;--green:#073e30;--edge:#d9d3c4;--gold:#f2d397}
+:lang(fr){font-family:Arial,sans-serif}button,a{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:3px solid #c28b39;outline-offset:3px}
+h1,h2,h3,p{margin:0}img{display:block;width:100%;object-fit:cover}
+aside,footer,.row,.sizes,.bar,.brand,.title,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+aside{background:var(--green);color:white;padding:6px 4%;font-size:12px}aside span:first-child{color:#ffe4b0}
+header,main,footer{margin:auto;width:min(92%,1140px)}header{height:92px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}header img{width:90px;mix-blend-mode:multiply}nav{justify-content:start;gap:22px;font-size:14px}.lang{justify-self:end;border-bottom:1px solid #947333;padding:5px 0}
+.hero{display:grid;grid-template-columns:47% 53%;background:var(--green);color:white;border-radius:6px;overflow:hidden}.hero>img{height:100%;min-height:100%;object-position:center 58%}.copy{padding:clamp(22px,3.8vw,52px);align-self:center}.eyebrow{color:var(--gold);font:13px Arial;letter-spacing:3px}
+h1{font-size:clamp(32px,3.7vw,52px);line-height:1.3;margin:14px 0}
+h1:lang(fr),h2:lang(fr),h3{font:600 clamp(37px,4.1vw,60px)/1 g,Georgia,serif;letter-spacing:-1px}
+h2:lang(fr){font-size:39px}.copy p{color:#e1ede3;font-size:15px}.sizes{gap:9px;margin:22px 0 12px}.sizes button{flex:1;padding:10px 4px;border:1px solid var(--edge);border-radius:5px;font-size:15px}.sizes button[aria-pressed=true],.pick[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.copy .sizes button{border-color:#68907e}.copy .sizes button[aria-pressed=true]{background:#fff9ee;color:var(--green);border-color:#fff9ee}
+.cta{display:flex;justify-content:center;align-items:center;gap:10px;background:var(--green);color:white;font-weight:bold;font-size:15px;text-align:center;padding:13px 10px;border-radius:5px;width:100%}.cta:hover{filter:brightness(1.12)}.copy .cta{color:#102f21;background:var(--gold)}.cta svg{width:21px;height:21px}.title{margin:44px 0 18px;align-items:baseline;flex-wrap:wrap;gap:4px}.title p,small,footer{color:#58675e;font-size:14px}
+h2{font-size:30px}.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.pick{display:flex;align-items:center;text-align:start;gap:13px;border-radius:6px;border:1px solid var(--edge);padding:8px;font:600 21px/1.1 g,Georgia,serif}.pick img{border-radius:3px;width:70px;height:70px}.pick span{flex:1}.pick i{font:20px Arial;padding:4px}.pick:hover{border-color:#997734}
+.order{background:#f2ecde;padding:20px;margin:16px 0;border-radius:6px}.order .sizes{margin:0;min-width:265px}.order .cta{width:auto;min-width:240px}.order p{margin-top:10px;font-size:14px}.cta[aria-disabled=true]{opacity:.57;cursor:default}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:28px}.product img{aspect-ratio:610/550;border-radius:6px}.product h3{font-size:clamp(26px,3vw,39px);margin:16px 0 7px;text-align:start}.product .sizes{margin-top:14px}.product p{font-size:15px}footer{border-top:1px solid var(--edge);margin-top:48px;padding:24px 0;flex-wrap:wrap}
+@media(max-width:940px){.hero{grid-template-columns:50% 50%}.hero>img{object-fit:contain}.pick{font-size:18px;gap:7px}.pick img{width:50px;height:58px}.bar{flex-wrap:wrap}.bar .cta{flex:1}.bar b{width:100%}}
+@media(max-width:740px){header{height:73px}header img{width:72px}nav a:first-child{display:none}aside{font-size:11px}.hero{display:flex;flex-direction:column-reverse}.hero>img{height:auto;min-height:0;aspect-ratio:1.56;object-fit:cover}.copy{width:100%;padding:20px}.copy .sizes{margin-top:14px}h1{margin:6px 0}h1:lang(fr){font-size:36px}.title{display:block;margin:30px 0 14px}h2{font-size:25px}h2:lang(fr){font-size:32px}.choices{gap:7px}.pick{display:block;position:relative;text-align:center;padding:4px;font-size:17px}.pick img{width:100%;height:auto;aspect-ratio:1.02}.pick span{display:block;padding:7px 0 4px;min-height:45px}.pick i{position:absolute;top:8px;right:8px;background:#fffdf3;color:var(--green);width:23px;height:23px;border-radius:50%;font:17px/23px Arial;padding:0}.pick[aria-pressed=true] i{background:var(--green);color:white}.order{padding:14px}.order .sizes{min-width:100%}.duo{grid-template-columns:1fr;gap:32px}.sizes button{font-size:14px}.lang{font-size:14px}footer{flex-direction:column;margin-top:32px}.eyebrow{font-size:11px}}
+</style></head>
+<body>
+<svg style="display:none"><symbol id="w" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="1.7" fill="none" d="M3.7 17.4A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" d="M7 7Q8 6 9 7L10.3 10 9 11.5Q10 14 13 15L14.5 13.5 17.5 15Q18 18 14 17.5 7 15.5 6.5 9Z"/></symbol></svg>
+<aside><span id="demo"></span><span id="cod"></span></aside>
+<header><nav><a id="coll" href="#flacons"></a><a href="https://wa.me/212717616080">WhatsApp</a></nav><img src="logo.webp" alt="PASHA الباشا"><a class="lang" id="switch"></a></header>
+<main><div class="hero"><div class="copy"><div class="eyebrow">PASHA · CASABLANCA</div><h1 id="headline"></h1><p id="delivery"></p><div class="sizes" id="heroSizes"></div><a class="cta" href="#trio" id="choose"></a></div><img id="hero" src="trio30.webp" alt="PASHA Trio 30 ml" fetchpriority="high"></div>
+<section id="trio"><div class="title"><h2 id="trioTitle"></h2><p id="explain"></p></div><div class="choices" id="choices"></div>
+<div class="order"><div class="bar"><b id="count" aria-live="polite"></b><div class="sizes" id="sizes"></div><a class="cta" id="order" aria-disabled="true"></a></div><p id="summary" aria-live="polite"></p></div></section>
+<section id="flacons"><div class="title"><h2 id="single"></h2><p id="note"></p></div><div class="duo" id="products"></div></section></main>
+<footer><a dir="ltr" href="https://www.instagram.com/pashaparfumes/">@pashaparfumes</a><span id="foot"></span><a dir="ltr" href="https://wa.me/212717616080">07 17 61 60 80</a></footer>
+<script>
+const $=id=>document.getElementById(id),fr=location.pathname.endsWith('fr.html'),t=(ar,f)=>fr?f:ar;
+document.documentElement.lang=fr?'fr':'ar-MA';document.documentElement.dir=fr?'ltr':'rtl';
+document.title=t('الباشا | عطور مغربية · معاينة','PASHA | Parfums du Maroc · Aperçu');
+Object.assign($('switch'),{lang:fr?'ar':'fr',href:fr?'./':'fr.html',textContent:t('Français','العربية')});
+for(const [id,a,f] of [
+['demo','معاينة غير رسمية','Aperçu non officiel'],['cod','الدفع عند الاستلام','Paiement à la livraison'],
+['coll','العطور','Parfums'],['headline','ثلاثة عطور على ذوقك','À vous de composer votre trio'],
+['delivery','التوصيل مجاني فكازا مع عروض الثلاثي.','Livraison offerte à Casablanca pour les trios.'],
+['choose','اختار العطور ديالك ↓','Composer mon trio ↓'],['trioTitle','شنو الروائح اللي عجباتك؟','Quels parfums aimez-vous ?'],
+['explain','اختار 3 عطور. باش تبدّل شي واحد، ضغط عليه مرة أخرى.','Choisissez 3 parfums. Touchez à nouveau un parfum pour le retirer.'],
+['single','عطر واحد','À l’unité'],['note','القنينة اللي فالصورة ديال 30 مل.','Flacon présenté en 30 ml.'],
+['foot','الباشا · الدار البيضاء · نموذج للمعاينة','PASHA · Casablanca · Maquette non officielle']])$(id).textContent=t(a,f);
+const items=[['zahra','Zahra Blanche'],['baies','Baies de l’Atlas'],['teffaha','Teffaha Rose'],['pistache','Pistache Royale'],['vanille','Lalla Vanille'],['pivoine','Pivoine Riad'],['leila','Lalla Leila'],['sucre','Sucre d’Ambre'],['halwa','Halwa Blanche']];
+const selected=new Set(), wa=msg=>'https://wa.me/212717616080?text='+encodeURIComponent(msg), icon='<svg aria-hidden="true"><use href="#w"/></svg> '+t('طلب عبر واتساب','Commander sur WhatsApp');
+let volume=30;
+function sizes(el,trio,cb){
+ for(const v of [30,50]){
+ const b=document.createElement('button'),price=trio?(v===30?149:199):(v===30?59:79);
+ b.dir='ltr';b.textContent=(trio?'3 × ':'')+v+' ml · '+price+' DH';b.dataset.size=v;b.setAttribute('aria-pressed',v===30);b.onclick=()=>{mark(el,v);cb(v,price)};el.append(b)
+ }}
+function mark(el,v){for(const b of el.children)b.setAttribute('aria-pressed',+b.dataset.size===v)}
+for(const id of ['sizes','heroSizes'])sizes($(id),true,v=>{
+volume=v;mark($('sizes'),v);mark($('heroSizes'),v);$('hero').src='trio'+v+'.webp';$('hero').alt='PASHA Trio '+v+' ml';update()});
+$('order').innerHTML=icon;
+function update(){
+const n=selected.size,price=volume===30?149:199,names=[...selected].join(' · '),link=$('order');
+$('count').textContent=t('الاختيارات','Sélection')+' '+n+' / 3';
+$('summary').textContent=names||t('كنأكدو توفر الروائح معاكم فواتساب.','Disponibilité des parfums à confirmer sur WhatsApp.');
+link.setAttribute('aria-disabled',n!==3);link.removeAttribute('href');
+if(n===3)link.href=wa(t('السلام عليكم، بغيت نطلب عرض الباشا ديال 3 عطور، كل واحد '+volume+' مل بـ '+price+' درهم للمجموع. '+names+'. واش متوفرين؟','Bonjour, je souhaite commander le trio PASHA de 3 × '+volume+' ml à '+price+' DH au total. '+names+'. Ces parfums sont-ils disponibles ?'));
+}
+for(const [file,name] of items){
+ const b=document.createElement('button');b.className='pick';b.setAttribute('aria-pressed','false');b.innerHTML='<img src="'+file+'.webp" alt=""><span dir="ltr">'+name+'</span><i aria-hidden="true">+</i>';
+ b.onclick=()=>{if(selected.has(name))selected.delete(name);else if(selected.size<3)selected.add(name);else{$('summary').textContent=t('حيد عطر من الثلاثة باش تزيد عطر آخر.','Retirez un parfum avant d’en ajouter un autre.');return}
+ b.setAttribute('aria-pressed',selected.has(name));b.lastChild.textContent=selected.has(name)?'✓':'+';update()};
+ $('choices').append(b)
+}
+update();
+for(const [file,name] of items.slice(0,2)){
+ const box=document.createElement('article');box.className='product';
+ box.innerHTML='<img src="'+file+'.webp" alt="'+name+'"><h3>'+name+'</h3><p>'+(file==='zahra'?t('زهر البرتقال','Fleur d’oranger'):t('الفواكه الحمراء','Fruits rouges'))+'</p><div class="sizes"></div><a class="cta">'+icon+'</a>';
+ const apply=(v,p)=>box.querySelector('a').href=wa(t('السلام عليكم، بغيت نطلب '+name+'، '+v+' مل بـ '+p+' درهم. واش متوفر وشحال التوصيل؟','Bonjour, je souhaite commander '+name+' en '+v+' ml à '+p+' DH. Est-il disponible et quels sont les frais de livraison ?'));
+ sizes(box.querySelector('.sizes'),false,apply);apply(30,59);$('products').append(box)
+}
+</script></body></html>
