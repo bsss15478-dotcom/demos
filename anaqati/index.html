@@ -17,10 +17,19 @@ nav .switch{color:var(--gold);font-weight:700;padding:10px 6px;text-decoration:u
 [dir=ltr] .cost{flex-wrap:wrap}
 @media(max-width:620px){nav{gap:8px}header{gap:4px}.brand{gap:6px}nav .switch{font-size:14px}nav a:last-child{padding:7px 9px}[dir=ltr] section p{max-width:none}[dir=ltr] h1{font-size:34px}[dir=ltr] h1 br{display:block}[dir=ltr] .pill{font-size:13px;padding:8px 10px}}
 @media(max-width:375px){.brand img{width:34px}.brand b{font-size:14px}nav a:last-child svg{display:none}nav{gap:2px}nav a:last-child{font-size:12px}}
+.ribbon{display:block;width:min(100%,620px);height:86px;margin:18px auto 0;fill:none;stroke:#b38b4f;stroke-width:1.45;stroke-linecap:round}.ribbon path{stroke-dasharray:1;stroke-dashoffset:var(--offset,0)}
+.ribbon{stroke:var(--gold);margin:12px auto 0;height:72px}
+#packs{padding-top:8px;scroll-margin-top:15px}
+@media(max-width:620px){.ribbon{height:52px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}main>section,main>section>img{animation:rise .85s ease-out both}main>section>img{animation-delay:.12s}.waiting{opacity:0;transform:translateY(38px)}.visible{animation:rise .85s cubic-bezier(.18,.69,.23,1) both;animation-delay:var(--delay,0s)}@keyframes rise{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.photo img{transition:none}}
+[hidden]{display:none!important}
+
 </style></head>
 <body><svg style="display:none"><symbol id="wh" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M3.7 17.4A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" d="M7 7Q8 6 9 7L10.3 10 9 11.5Q10 14 13 15L14.5 13.5 17.5 15Q18 18 14 17.5 7 15.5 6.5 9Z"/></symbol></svg>
 <header><div class="brand"><img src="01.webp" alt=""><b>أناقتي للعطور<small>ANAQATI</small></b></div><nav><a href="https://www.instagram.com/parfumeranaqati/">إنستغرام</a><a class="switch" href="fr.html" lang="fr" hreflang="fr">Français</a><a href="https://wa.me/212724942992"><svg><use href="#wh"/></svg>واتساب</a></nav></header>
 <main><section><img src="04.webp" alt="قنينات وتقسيمات باقة أناقتي" fetchpriority="high"><small>معاينة غير رسمية</small><h1>أناقتكم <br><em>تبدأ من عندنا</em></h1><p>جرّب روائح مختلفة قبل ما تختار القنينة الكبيرة.</p><a class="action" href="#packs">شوف الباقات <span>↓</span></a></section>
+<svg aria-hidden="true" class="ribbon" viewBox="0 0 600 90"><path pathLength="1" d="M4 51 Q88 30 176 51 T260 49 C271 12 244 28 264 50 Q275 62 300 77 C304 68 354 37 330 19 C315 8 301 27 300 39 C292 5 265 14 273 35 C279 52 329 69 343 43 C351 23 329 36 343 50 Q369 66 422 50 T596 51"/></svg>
 <div class="row" id="packs"><h2>باقات التقسيمات</h2><div id="filters"></div></div><div id="grid"></div></main>
 <footer><a href="https://www.instagram.com/parfumeranaqati/" dir="ltr">@parfumeranaqati</a><span>أناقتي للعطور · نموذج للمعاينة فقط</span><a dir="ltr" href="tel:+212724942992">07 24 94 29 92</a></footer>
 <dialog><div class="row"><b></b><button aria-label="سد الصورة">×</button></div><img alt=""><a></a></dialog>
@@ -31,9 +40,13 @@ const packs=[
 [5,'Summer Class',185,4,52],[6,'Summer Pack',229,5,56],[4,'باقة أناقتي',null,4,52]];
 const grid=document.querySelector('#grid'),dlg=document.querySelector('dialog'),filters=document.querySelector('#filters');
 const wa='<svg><use href="#wh"/></svg> طلب عبر واتساب';
+const motion=matchMedia('(prefers-reduced-motion: no-preference)');
+const observer=motion.matches&&'IntersectionObserver' in window?new IntersectionObserver(events=>{for(const e of events)if(e.isIntersecting){e.target.classList.replace('waiting','visible');observer.unobserve(e.target)}},{threshold:.03}):null;
+function reveal(el){if(observer){el.classList.add('waiting');observer.observe(el)}}
+
 function show(group){
 for(const b of filters.children)b.setAttribute('aria-pressed',b.textContent===group);
-grid.replaceChildren();
+observer?.disconnect();grid.replaceChildren();
 for(const [id,name,price,n,y] of packs){
 if(group==='حتى لـ 200 درهم'&&(!price||price>200)||group==='فوق 200 درهم'&&price<=200)continue;
 const src=String(id).padStart(2,'0')+'.webp',amount=price?price+' درهم':'الثمن في واتساب';
@@ -41,8 +54,13 @@ const url='https://wa.me/212724942992?text='+encodeURIComponent('السلام ع
 const card=document.createElement('article');
 card.innerHTML='<button class="photo" aria-label="شوف تفاصيل '+name+'"><img loading="lazy" style="--y:-'+y+'%;--mid:'+y+'%" src="'+src+'" alt="'+name+'"><span>↗</span></button><div class="info"><h3 dir="auto" lang="'+(/[A-Z]/.test(name)?'en':'ar')+'">'+name+'</h3><p>'+n+' عطور'+(id===4?'':' · 10 مل لكل عطر')+'</p><div class="cost"><b>'+amount+'</b><small>'+(price?'التوصيل داخل فالثمن':'')+'</small></div><a href="'+url+'">'+wa+'</a></div>';
 card.querySelector('button').onclick=()=>{dlg.querySelector('b').textContent=name;Object.assign(dlg.querySelector('img'),{src,alt:name});Object.assign(dlg.querySelector('a'),{href:url,innerHTML:wa});dlg.showModal()};
-grid.append(card);
+card.style.setProperty('--delay',(grid.childElementCount%2)*.08+'s');
+grid.append(card);reveal(card);
 }}
 for(const g of ['الكل','حتى لـ 200 درهم','فوق 200 درهم']){const b=document.createElement('button');b.className='pill';b.textContent=g;b.onclick=()=>show(g);filters.append(b)}
 show('الكل');dlg.querySelector('button').onclick=()=>dlg.close();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+const ribbon=document.querySelector('.ribbon');let scheduled=false;
+function ink(){scheduled=false;const y=ribbon.getBoundingClientRect().top;const progress=Math.max(0,Math.min(1,(innerHeight-y)/(innerHeight*.42)));ribbon.style.setProperty('--offset',motion.matches?1-progress:0)}
+function scrollUpdate(){if(!scheduled){scheduled=true;requestAnimationFrame(ink)}}
+addEventListener('scroll',scrollUpdate,{passive:true});addEventListener('resize',scrollUpdate);motion.addEventListener?.('change',scrollUpdate);ink();
 </script></body></html>
