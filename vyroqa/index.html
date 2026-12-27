@@ -11,9 +11,93 @@ section{padding:62px 0}h2{font-size:clamp(31px,3.4vw,48px);letter-spacing:-.025e
 @media(max-width:700px){header{height:66px}.brand{font-size:18px;gap:6px;letter-spacing:2px}.brand svg{width:25px;height:32px}header .row{gap:6px}header .btn{padding:10px 13px;font-size:13px}.hero{display:flex;flex-direction:column-reverse}.hero img{aspect-ratio:1.78;height:auto;object-position:50% 68%}.intro{width:100%;padding:24px 5% 28px}.tag{font-size:10px}h1{font-size:clamp(32px,8.5vw,42px);margin:12px 0}.intro p{font-size:14px}.intro .btn{margin-top:8px;padding:12px 18px}.top{gap:8px}.top select{font-size:13px;padding:10px 5px}h2{font-size:29px}.note{margin:10px 0 2px;font-size:12px}.grid{display:block}section{padding:32px 0}article{display:grid;grid-template-columns:40% 1fr;gap:14px;align-items:center;padding:18px 0}.photo{aspect-ratio:1.22;background-size:300% 366%}.info{padding:0}.info h3{font-size:20px}.info small{font-size:12px;margin:6px 0}.info .row{gap:4px}.info b{font-size:17px}.info b span{font-size:12px}.info button{font-size:13px;min-height:40px}#request{padding:28px 5%}form{gap:12px}label:nth-child(-n+2){grid-column:1/-1}input{padding:4px}.foot{display:grid}.foot small{font-size:13px}}
 @media(max-width:375px){header .btn{padding:10px}.brand{font-size:16px}.top h2{font-size:25px}.info h3{font-size:18px}.info small{font-size:11px}article{gap:10px}.info b{font-size:15px}.info button{font-size:12px}form{grid-template-columns:1fr}}
 #trip{padding:32px 0 0}#trip h2{font-size:32px}.quick{display:flex;gap:6px}.quick button{font-size:14px;padding:9px 14px}.quick [aria-pressed=true]{background:#13293e;color:white}#dates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin:20px 0}#dates input,#dates select{width:100%;display:block;height:46px;font-size:16px;min-width:0;margin-top:6px}#dates label{min-width:0;grid-column:auto}#summary{background:#eee9de;padding:18px}#rule,.rate{font-size:13px;color:#675637}#summary a{flex-shrink:0}#estimate{white-space:pre-line}#request a{color:#efd7ab;text-decoration:underline}button:disabled{opacity:.55}.info small{margin-bottom:3px}#fleet{padding-top:35px}@media(max-width:700px){#dates{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#dates label{font-size:12px}#trip .top,#summary{display:grid}#trip h2{font-size:26px}#summary{padding:14px;gap:10px}.info b{font-size:16px}.info b span{display:block;font-size:11px}.rate{font-size:12px}.info .row{margin-top:6px}}
+/* Catalogue — scoped to the existing hero */
+.folio{--ink:#112439;--foil:#e4c89b;--paper:#faf9f5}
+.animated-folio:after{content:"";display:block;height:38vh;height:38svh}
+.animated-folio .hero{position:sticky;top:0}
+.showcase{position:relative;isolation:isolate;overflow:hidden;height:clamp(420px,39vw,650px);background:#e9dfcc;color:var(--ink);container-type:size}
+.showcase .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:6}
+.exhibit{display:none}
+.loaded .exhibit{display:block}
+.loaded .still{visibility:hidden}
+.exhibit,.stone,.courtyard{position:absolute;inset:0}
+.stone{background:linear-gradient(116deg,#fff6e8b0,transparent 44%,#95795338),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='s'%3E%3CfeTurbulence baseFrequency='.018 .04' numOctaves='5' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23b49b71' filter='url(%23s)' opacity='.24' d='M0 0h420v420H0z'/%3E%3C/svg%3E")}
+.courtyard{background:linear-gradient(#30251713,#25180566),url(menara.webp) left top/144% auto;opacity:0}
+.courtyard:after{content:"";position:absolute;inset:0 0 0 50%;background:inherit;background-size:100% 100%,288% auto;transform:scaleX(-1)}
+.stage{position:absolute;inset:0 0 46px;perspective:1150px;direction:ltr}
+.volume{position:absolute;width:min(42cqw,53cqh);aspect-ratio:.75;left:50%;top:50%;transform-style:preserve-3d;font:normal min(2cqw,2.45cqh) Georgia,serif}
+.paper,.leaf,.face,.lining,.turn{position:absolute;inset:0;border-radius:2px 6px 6px 2px}
+.paper,.lining,.turn{background:linear-gradient(90deg,#cfc2a9,#efe8d7 6%,#fffcf2 24%,#faf4e6);box-shadow:2px 2px #d2c6b1,3px 4px #fff7df,5px 6px #bbaa8b,5px 12px 19px #34210b55}
+.paper,.face,.lining,.turn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1em}
+.leaf,.turn{transform-origin:left center;transform-style:preserve-3d}
+.face,.lining{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face{background:linear-gradient(90deg,#071421,#203951 3%,#09192a 5%,transparent 9%),linear-gradient(125deg,#203b54,#102438 60%,#0a1c2c);color:var(--foil);box-shadow:inset 0 0 0 1px #071522,2px 4px 6px #180d0440}
+.face:before,.lining:before,.paper:before,.turn:before{content:"";position:absolute;inset:5% 6% 5% 9%;border:1px solid #ba965a99;outline:1px solid #bfa06566;outline-offset:3px}
+.face svg{width:24%;stroke:var(--foil)}
+.face strong,.lining strong{font-weight:400;letter-spacing:.18em;font-size:1.42em}
+.face small,.lining small,.paper small,.turn small{letter-spacing:.17em;font:normal .69em Arial;letter-spacing:.18em}
+.lining{transform:rotateY(180deg);color:#936d38}
+.paper svg,.turn svg{width:76%;stroke:#a17939;fill:none;stroke-width:1.4}
+.paper b,.turn b{font-weight:400;font-size:1.28em}
+.arch{position:absolute;bottom:6%;left:50%;width:min(68cqw,76cqh);aspect-ratio:1/1.01;background:#faf5e9;border:4px solid #f8efdd;border-radius:50% 50% 3px 3px;box-shadow:0 18px 30px #26160454,0 0 0 1px #ab884d;overflow:hidden;opacity:0;transform-origin:50% 100%}
+.portrait{position:absolute;inset:0;background-image:url(collection.webp);background-size:300% 300%}
+.legend{position:absolute;inset:auto 0 0;background:#fcf8ee;text-align:center;padding:2.5% 0;border-top:2px solid #c19d62}
+.legend strong{display:block;font:normal clamp(17px,4.6cqh,30px)/1.15 Georgia,serif}
+.legend span{font-size:clamp(11px,2.8cqh,16px);color:#74552a}
+.turn{inset:0 0 0 50%;border-radius:0;opacity:0;font:normal min(2.6cqw,2cqh) Georgia,serif}
+.tabs{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:center;direction:ltr;gap:2px;background:#11243914}
+.tabs button{min-height:42px;flex:1;max-width:49px;font:14px Georgia;color:#173049;background:#f7f1e5;border:0;border-top:2px solid #c4a978;padding:0;border-radius:4px 4px 0 0}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--foil)}
+.tabs button:focus-visible{outline:2px solid #c69a4c;outline-offset:-4px}
+.open-book{position:absolute;inset:0 0 46px;background:none;border:0;width:100%;z-index:2}
+.open-book:focus-visible{outline:2px solid #ab884d;outline-offset:-5px}
+.folio h1,.action-mask{overflow:hidden}.folio h1 span[data-ar],.folio h1 em{display:block;padding-bottom:.06em}
+.action-mask{width:fit-content}
+@keyframes unveil{from{transform:translateY(100%);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+.animated-folio h1 span[data-ar],.animated-folio h1 em,.animated-folio .action-mask a{animation:unveil .6s cubic-bezier(.2,.7,.2,1) both}
+.animated-folio h1 span[data-ar],.animated-folio h1 em{display:block}
+.animated-folio h1 em{animation-delay:.08s}
+.animated-folio .action-mask a{animation-delay:.13s}
+}
+@media(max-width:700px){
+.animated-folio:after{height:18vh;height:18svh}
+.showcase{height:clamp(272px,80vw,360px)}
+.volume{width:min(41cqw,50cqh)}
+.arch{width:min(68cqw,73cqh)}
+.tabs button{font-size:13px}
+}
+@media(max-height:660px) and (max-width:700px),(max-height:530px){
+.animated-folio:after{height:0}.animated-folio .hero{position:relative}
+}
+.portrait{inset:-7% 0 7%}
+.courtyard{background:linear-gradient(transparent 52%,#40291075 78%,#21170df5),url(menara.webp) left top/144% auto no-repeat,#956846}
+.courtyard:after{background-color:transparent;background-size:100% 100%,288% auto}
+.tabs{background:#112439}
+.tabs button[aria-pressed=true]{border-top-color:#112439}
+.folio h1{overflow:visible}
+.folio h1 .mask-line{display:block;overflow:hidden}
+.folio h1 .mask-line em{padding-inline-end:.07em}
+@media(min-width:701px) and (max-width:980px){.courtyard{background-size:100% 100%,auto 118%}.courtyard:after{background-size:100% 100%,auto 118%}}
 </style></head><body>
 <header><a class="brand" href="#" dir="ltr"><svg viewBox="0 0 40 48" fill="none" stroke="#987338" stroke-width="1.6" aria-hidden="true"><path d="M2 4H38V25Q38 35 20 45Q2 35 2 25Z"/><path d="M7 12H16M11 12L20 33L30 12M25 12H34M15 12L22 28"/></svg>VYROQA</a><nav><a href="#trip" data-ar="السيارات">Nos véhicules</a><a href="#agency" data-ar="شروط الكراء">Conditions de location</a></nav><div class="row"><button id="lang">AR</button><a class="btn" href="#trip" data-ar="طلب الحجز">Réserver</a></div></header>
-<main><div class="hero"><div class="intro"><div class="tag" data-ar="كراء السيارات">Location de voitures</div><h1 data-ar="اكتشف مراكش<br><em>على مهل.</em>">Marrakech,<br><em>en toute liberté.</em></h1><p data-ar="اختار السيارة ومكان التسلّم، فمطار المنارة أو وسط المدينة، ووجد طلب الحجز عبر واتساب.">Choisissez votre véhicule et votre point de départ, à l’aéroport Ménara ou en centre-ville.</p><a class="btn" href="#trip"><span data-ar="حسب ثمن الكراء">Estimer ma location</span> ↓</a></div><img src="menara.webp" alt="Dacia Duster · Marrakech"></div>
+<main><div class="folio"><div class="hero"><div class="intro"><div class="tag" data-ar="كراء السيارات">Location de voitures</div><h1><span class=mask-line><span data-ar="اكتشف مراكش">Marrakech,</span></span><span class=mask-line><em data-ar="على مهل.">en toute liberté.</em></span></h1><p data-ar="اختار السيارة ومكان التسلّم، فمطار المنارة أو وسط المدينة، ووجد طلب الحجز عبر واتساب.">Choisissez votre véhicule et votre point de départ, à l’aéroport Ménara ou en centre-ville.</p><div class="action-mask"><a class="btn" href="#trip"><span data-ar="حسب ثمن الكراء">Estimer ma location</span> ↓</a></div></div><div class="showcase">
+<img class="still" src="menara.webp" alt="Dacia Duster · Marrakech" fetchpriority="high">
+<div class="exhibit">
+<div class="stone"></div><div class="courtyard"></div>
+<div class="stage" aria-hidden="true">
+<div class="volume">
+<div class="paper"><small>MARRAKECH</small>
+<svg viewBox="0 0 240 88"><path d="M11 65Q4 61 10 43L16 36 22 24Q27 20 82 17L124 18Q145 21 174 39L214 45Q230 48 229 64L221 68H207M172 68H68M32 68L11 65M17 38L167 40 136 24Q130 21 100 22L40 25 27 38M91 22L90 65M139 28L143 63M71 61H164M12 46L26 47 25 52H10M225 52L204 50 215 56H228M76 45H85M125 45H134M30 66A19 19 0 0 1 68 66M171 66A19 19 0 0 1 209 66"/><circle cx="49" cy="66" r="15"/><circle cx="190" cy="66" r="15"/><circle cx="49" cy="66" r="8"/><circle cx="190" cy="66" r="8"/></svg>
+<b></b></div>
+<div class="leaf"><div class="lining"><strong>VYROQA</strong><small>MARRAKECH</small></div><div class="face"><svg viewBox="0 0 40 48" fill="none" stroke="#987338" stroke-width="1.6" aria-hidden="true"><path d="M2 4H38V25Q38 35 20 45Q2 35 2 25Z"/><path d="M7 12H16M11 12L20 33L30 12M25 12H34M15 12L22 28"/></svg><strong>VYROQA</strong><small>MARRAKECH</small></div></div>
+</div>
+<div class="arch"><div class="portrait"></div><div class="legend"><strong></strong><span></span></div><div class="turn"></div></div>
+</div>
+<button class="open-book" aria-label="Ouvrir le catalogue / فتح الكتالوج"></button>
+<div class="tabs" role="group" aria-label="Catalogue / الكتالوج"></div>
+</div></div>
+</div></div>
 <section id="trip">
 <div class="top"><h2 data-ar="حسب تكلفة الكراء">Estimez votre location</h2><div class="quick"><button data-days="3" data-ar="3 أيام">3 jours</button><button data-days="7" data-ar="أسبوع">7 jours</button></div></div>
 <div id="dates">
@@ -81,4 +165,94 @@ const message=[tr('Bonjour VYROQA, demande de location à Marrakech','السلا
 $('pre').textContent=message;$('#send').href='https://wa.me/?text='+encodeURIComponent(message);$('dialog').showModal()};
 $('#close').onclick=()=>$('dialog').close();
 render()
+;(()=>{
+ const root=$('.folio'),cover=$('.leaf'),book=$('.volume'),arch=$('.arch'),scene=$('.courtyard'),opener=$('.open-book'),turn=$('.turn'),tabs=$('.tabs');
+ const motion=matchMedia('(prefers-reduced-motion: reduce)');
+ const lite=(navigator.deviceMemory<=2||navigator.hardwareConcurrency<=2||navigator.connection?.saveData);
+ const still=()=>motion.matches||lite;
+ const clamp=x=>Math.max(0,Math.min(1,x));
+ const ease=x=>{x=clamp(x);return x*x*(3-2*x)};
+ let selected=4,visible=true,forced=false,frame=0,swap=0,begin=0,last=0,from=0;
+ turn.innerHTML=$('.paper').innerHTML;
+ function label(i){
+   const [name,price,cat]=cars[i];
+   const category=tr(['','Économique','Familiale','SUV'],['','اقتصادية','عائلية','SUV'])[cat];
+   return category+' · '+money(duration()>=6?price*.9:price)+tr(' / jour',' لليوم')
+ }
+ function details(){
+   const i=selected,name=cars[i][0];
+   $('.paper b').textContent=$('.legend strong').textContent=name;
+   $('.legend span').textContent=label(i);
+   $('.legend').dir=ar?'rtl':'ltr';
+   $('.portrait').style.backgroundPosition=i%3*50+'% '+Math.floor(i/3)*50+'%';
+   Array.from(tabs.children).forEach((b,n)=>{
+     b.setAttribute('aria-pressed',i===n);
+     b.title=cars[n][0];b.setAttribute('aria-label',cars[n][0]+' · '+label(n))
+   });
+ }
+ function pose(p){
+   let opening=ease(p/.47),lift=ease((p-.44)/.4),reveal=ease((p-.65)/.35);
+   book.style.transform='translate(-'+(50-50*opening)+'%,-50%) rotateX('+(19+opening*16)+'deg) rotateZ('+(-9+9*opening)+'deg) scale('+(1-.1*opening-.22*reveal)+')';
+   cover.style.transform='rotateY('+(-177*opening)+'deg)';
+   book.style.opacity=1-.84*reveal;
+   arch.style.transform='translate(-50%,'+(27*(1-lift))+'%) rotateX('+(47*(1-lift))+'deg) scale('+(.7+.30*lift)+')';
+   arch.style.opacity=lift;
+   scene.style.opacity=reveal;
+   opener.hidden=p>.97;
+ }
+ function draw(now){
+   frame=0;if(!visible)return;
+   const run=root.offsetHeight-$('.hero').offsetHeight;
+   const p=still()?1:forced?1:clamp((document.querySelector('header').offsetHeight-root.getBoundingClientRect().top)/Math.max(run+document.querySelector('header').offsetHeight,1));
+   if(begin){
+     const t=still()?1:clamp((now-begin)/640);
+     last=from+(1-from)*ease(t);if(t>=1)begin=0;
+   }else last=p;
+   pose(last);
+   if(swap){
+     const t=still()?1:clamp((now-swap)/640);
+     turn.style.transform='perspective(600px) rotateY('+(-176*ease(t))+'deg)';
+     turn.style.opacity=Math.min(1,t*10,(1-t)*5);
+     if(t>=1)swap=0;
+   }
+   if(begin||swap)queue()
+ }
+ function queue(){if(visible&&!frame)frame=requestAnimationFrame(draw)}
+ function open(){
+   if(last<.98&&!still()&&!begin){from=last;begin=performance.now()}
+   forced=true;queue()
+ }
+ opener.onclick=open;
+ cars.forEach(([name],i)=>{
+   const b=document.createElement('button');b.textContent=String(i+1).padStart(2,'0');
+   b.onclick=()=>{
+     if(selected!==i){
+       selected=i;turn.querySelector('b').textContent=name;details();
+       if(!still()){
+         swap=performance.now();
+         $('.portrait').getAnimations().forEach(a=>a.cancel());
+         $('.portrait').animate([{opacity:0,transform:'scale(.94) translateY(6%)'},{opacity:1,transform:'none'}],{duration:520,easing:'ease-out'})
+       }
+     }
+     open()
+   };tabs.append(b)
+ });
+ function setup(){
+   root.classList.toggle('animated-folio',!still());
+   if(still()){begin=swap=0;turn.style.opacity=0}
+   details();queue()
+ }
+ const sheet=new Image();
+ sheet.onload=()=>{
+   if(!('IntersectionObserver' in window)||!CSS.supports('width:1cqw'))return;
+   setup();pose(still()?1:0);
+   root.classList.add('loaded');
+   new IntersectionObserver(([e])=>{visible=e.isIntersecting;if(visible)queue()}).observe(root);
+   addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);
+   motion.addEventListener('change',setup);
+   $('#lang').addEventListener('click',details);
+   new MutationObserver(details).observe($('#count'),{childList:true});
+ };
+ sheet.src='collection.webp'
+})();
 </script></body></html>
