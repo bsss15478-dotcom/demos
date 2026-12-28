@@ -1,10 +1,182 @@
 <!doctype html><html lang="fr"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0E2436">
 <title>Vyroqa | Location de voitures à Marrakech</title>
-<link rel="stylesheet" href="edition.css">
+<!-- Keep the layout and markup in a single cache entry. -->
+<style>
+@font-face{font-family:Edition;src:url(editorial.woff2);font-weight:500;font-display:swap}
+@font-face{font-family:PlexAR;src:url(arabic.woff2);font-display:swap}
+:root{--ink:#0e2436;--paper:#f4efe6;--stone:#e7ded0;--foil:#c8a97e;--rule:1px solid #0e243633;--measure:min(89%,1240px);--serif:500 1em/1 Edition,Georgia,serif;--sans:Arial,PlexAR,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 var(--sans);color:var(--ink);background:white}
+a{color:inherit;text-decoration:none}
+button,input,select,.btn{font:inherit;color:inherit;border-radius:1px;border:var(--rule);padding:10px 12px;background:white;min-width:0}
+button,select,.btn{cursor:pointer}
+button,.btn{font-size:14px;min-height:44px}
+.btn,.info button{display:inline-flex;align-items:center;justify-content:center;gap:28px;background:var(--ink);color:white;border:0;padding:14px 25px;font-weight:600}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #a57531;outline-offset:3px}
+header,section,.foot{width:var(--measure);margin:auto}
+header,.brand,nav,.top,.row,.foot,.quick{display:flex;align-items:center;justify-content:space-between;gap:18px}
+header{height:86px}
+.brand{font:var(--serif);font-size:27px;letter-spacing:.13em;gap:11px}
+.brand svg{width:29px;stroke:currentColor}
+nav{gap:36px;font-size:14px}
+#lang,header .btn,.quick button{background:transparent;color:inherit;border:none;padding:6px 3px}
+header .btn,nav a,#request a,.quick button{background:linear-gradient(currentColor,currentColor) bottom left / 0 1px no-repeat}
+header .btn,#request a,.quick [aria-pressed=true],nav a:hover{background-size:100% 1px}
+header .btn{min-height:0;padding-block:2px}
+.quick{gap:20px}.quick button{white-space:nowrap}
+h1,h2,h3{margin:0;font:var(--serif);letter-spacing:-.038em}
+h2{font-size:clamp(36px,4vw,60px)}
+h3{font-size:clamp(31px,3.3vw,52px)}
+p{margin:0}
+.hero{display:grid;grid-template-columns:44% 56%;align-items:stretch;max-width:1800px;margin:auto;background:var(--paper)}
+.intro{align-self:center;padding:48px 0 48px max(5.5vw,(100vw - 1240px)/2);position:relative;z-index:1;pointer-events:none}
+.intro a{pointer-events:auto}
+h1{font-size:clamp(58px,7.35vw,123px);line-height:.94}
+.intro p{max-width:min(87%,356px);margin-block:26px 32px;color:#344758}
+.action-mask a:after{content:'↓';font:20px Arial}
+.mask-line{display:block}
+.catalog-caption{position:absolute;inset-inline-start:5%;top:5%;font-size:13px}
+#trip{padding-block:clamp(42px,5vw,80px) 12px}
+#dates,form{display:grid;gap:20px;grid-template-columns:repeat(4,minmax(0,1fr));margin-block:28px}
+label{min-width:0;font-size:14px;display:block}
+label[hidden]{display:none}
+label input,label select{display:block;width:100%;margin-top:6px;height:51px;font-size:16px;color:var(--ink)}
+#summary{border-block:var(--rule);padding-block:20px}
+#rule,.note,.rate{font-size:14px;color:#465868}
+#summary a{flex-shrink:0}
+#fleet{padding:60px 0 84px}
+.note{margin:18px 0 30px}
+.grid article{display:grid;grid-template-columns:55% 1fr;align-items:center;gap:7%;padding-block:42px;border-top:var(--rule)}
+.grid article:nth-child(even){grid-template-columns:1fr 55%}
+.grid article:nth-child(even) .photo{grid-column:2;grid-row:1}
+.photo{aspect-ratio:1.57;background:url(collection.webp) no-repeat;background-size:300% 471%;overflow:hidden}
+.info{min-width:0}
+.info h3{margin-block:0 22px}
+.info small,.rate{display:flex;align-items:center;gap:8px;border-top:var(--rule);padding-block:11px;font-size:15px}
+.info small{justify-content:space-between}
+.info .row{padding-top:18px;border-top:var(--rule);flex-wrap:wrap;gap:12px}
+.info b{font:var(--serif);font-size:32px}.info b span{font:14px var(--sans)}
+.info button{padding:12px 26px}
+form{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}
+.wide{grid-column:1/-1}
+form .btn{color:var(--ink);background:var(--foil)}
+.trust{padding-block:72px}
+.trust>div{display:grid;grid-template-columns:45% 1fr;gap:5%}
+footer{background:var(--paper)}
+.foot{padding-block:40px}
+dialog{width:min(92%,490px);border:0;color:var(--ink);padding:28px}
+dialog::backdrop{background:#0e2436bd}
+pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;padding-block:15px;border-block:var(--rule)}
+[dir=rtl] body{font-family:PlexAR,Arial,sans-serif}
+[dir=rtl] :is(h1,h2){font:400 1em/1.35 PlexAR,Arial,sans-serif;letter-spacing:0}
+[dir=rtl] h1{font-size:clamp(50px,5.6vw,92px)}
+html[dir=rtl] h2{font-size:clamp(28px,3vw,46px)}
+[dir=rtl] .info b{font:25px PlexAR,Arial}
+[dir=rtl] .info h3{text-align:right}
+[dir=rtl] .intro{padding-inline:max(5.5vw,(100vw - 1240px)/2) 0}
+[dir=rtl] :is(input[type=date],input[type=time]){direction:ltr;text-align:right}
+[dir=rtl] .quick button{font-size:16px}
+@media(max-width:980px){
+ nav{display:none}
+ .trust>div{grid-template-columns:1fr;gap:24px}
+ #dates{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid article{gap:4%}
+ .info .row{flex-wrap:wrap}
+}
+@media(max-width:700px){
+ :root{--measure:90%}
+ header{height:66px}.brand{font-size:21px;gap:7px}.brand svg{width:23px}
+ header .row{gap:14px}
+ .hero{display:flex;flex-direction:column}
+ .intro,[dir=rtl] .intro{padding:28px 5% 25px;width:100%}
+ h1{font-size:clamp(45px,13vw,75px);line-height:.97}
+ [dir=rtl] h1{font-size:clamp(35px,9.5vw,56px)}
+ .intro p{margin-block:13px 18px;font-size:15px;max-width:100%}
+ .intro .btn{padding:12px 19px}
+ .top{gap:10px;flex-wrap:wrap}
+ .quick{gap:14px}
+ #trip h2{font-size:32px}
+ #dates,form{gap:16px 10px}
+ #dates{margin-block:19px}
+ label{font-size:13px}
+ label input,label select{padding-inline:6px}
+ #summary{display:grid;gap:14px}
+ #rule,.note{font-size:13px}
+ #fleet{padding-block:38px 48px}
+ #category{max-width:48%;font-size:13px;padding:10px 4px}
+ .note{margin-block:15px 20px}
+ .grid article,.grid article:nth-child(even){display:flex;flex-direction:column;align-items:stretch;gap:20px;padding-block:25px 34px}
+ .info h3{margin-bottom:14px;font-size:35px}
+ .info .row{padding-top:12px}
+ .info small,.rate{padding-block:8px;font-size:14px}
+ .info b{font-size:27px}
+ .info button{padding:11px 18px}
+
+
+ .trust{padding-block:44px}.foot{display:grid}
+ .foot small{font-size:13px}
+}
+@media(max-width:369px){form{grid-template-columns:1fr}.top h2{font-size:29px}header .row{gap:6px}.brand{font-size:18px}}
+@media(prefers-reduced-motion:no-preference){
+ nav a,.quick button{transition:background-size .6s}
+ .photo{transition:transform .75s ease}
+ @media(hover:hover){article:hover .photo{transform:scale(1.012)}}
+}
+.leadCar{padding:0;border:0;min-width:0;position:relative;display:flex;flex-direction:column;background:var(--ink);color:white}
+.leadCar img{display:block;width:100%;height:auto;flex:1;object-fit:cover;min-height:0}
+.leadCar>span{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 5%}
+.leadCar b{font:500 24px Edition,serif}
+.leadCar span span{border-bottom:1px solid var(--foil)}
+article[data-id]{cursor:pointer}
+#count{font-weight:600}
+.invalid,#estimate small{color:#923923}
+body:has(dialog[open]){overflow:hidden}
+#request{width:min(100%,590px);max-width:100%;padding:0;max-height:94dvh;overscroll-behavior:contain}
+.sheetHead{position:sticky;top:0;background:var(--ink);color:white;display:flex;align-items:center;justify-content:space-between;padding:13px 5%;z-index:2;gap:10px}
+#model,html[dir=rtl] #model{font:500 clamp(26px,6vw,38px)/1.15 Edition,Georgia,serif;outline:none}
+#dismiss{background:transparent;border:0;font:30px Arial;padding:0;width:44px}
+#booking{padding:20px 5% 26px;gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#booking p{font-size:13px;color:#465868}
+#booking label{font-size:13px}
+#booking input,#booking select{height:46px;padding:7px;font-size:16px}
+#booking .btn{background:var(--ink);color:white}
+#estimate{background:var(--paper);padding:14px;font-size:15px;line-height:1.7}
+#estimate b{font-weight:500}
+#estimate .row:last-of-type{border-top:var(--rule);margin-top:7px;padding-top:7px;font-weight:bold}
+#estimate .row:last-of-type b{font-weight:700;font-size:20px}
+#estimate .row{flex-wrap:wrap;gap:4px}
+#preview .row{flex-wrap:wrap}
+@media(max-width:700px){
+ .leadCar{order:-1}
+ .leadCar>span{padding-block:10px}
+ .leadCar b{font-size:21px}
+ .mask-line{display:inline}
+ 
+ h1{font-size:9.6vw}
+ [dir=rtl] h1{font-size:8.5vw}
+ .intro,[dir=rtl] .intro{padding-block:22px}
+ #trip{padding-top:28px}
+ #dates{gap:12px}
+ #request{margin:auto 0 0;max-height:95dvh}
+ #booking{gap:12px 9px}
+ #booking input[type=date]{font-size:14px}
+ #booking label:has(#time){grid-column:1/-1}
+ #flightBox{grid-column:1/-1}
+ #fleet{padding-top:22px}
+ .rate{flex-wrap:wrap}
+}
+@media(max-width:359px){#booking{grid-template-columns:1fr}.leadCar>span{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+dialog:not([open]){display:none!important}
+.leadCar,.leadCar img{width:100%;max-width:100%;min-width:0}
+.hero{grid-template-columns:minmax(0,44fr) minmax(0,56fr)}
+</style>
 </head><body>
 <header><a class="brand" href="#" dir="ltr"><svg viewBox="0 0 40 48" fill="none" stroke="#987338" stroke-width="1.6" aria-hidden="true"><path d="M2 4H38V25Q38 35 20 45Q2 35 2 25Z"/><path d="M7 12H16M11 12L20 33L30 12M25 12H34M15 12L22 28"/></svg>VYROQA</a><nav><a href="#trip" data-ar="السيارات">Nos véhicules</a><a href="#agency" data-ar="شروط الكراء">Conditions de location</a></nav><div class="row"><button id="lang">AR</button><a class="btn" href="#trip" data-ar="طلب الحجز">Réserver</a></div></header>
-<main><div class="folio"><div class="hero"><div class="intro"><h1><span class="mask-line"><span data-ar="كراء السيارات">Marrakech</span></span><span class="mask-line"><span data-ar="في مراكش">en voiture</span></span></h1><p data-ar="تسلّم السيارة فمطار المنارة أو وسط المدينة. اختار التواريخ باش تعرف الثمن الإجمالي.">Retrait à l’aéroport Ménara ou en centre-ville. Choisissez vos dates pour connaître le montant de la location.</p><div class="action-mask"><a class="btn" href="#trip"><span data-ar="شوف السيارات">Voir les voitures</span></a></div></div><button type="button" class="leadCar" data-id="4"><img src="menara.webp" width="1200" height="800" fetchpriority="high" alt="Dacia Duster"><span><b dir="ltr">Dacia Duster</b><span data-ar="احجز السيارة">Réserver ce modèle</span></span></button></div></div>
+<main><div class="folio"><div class="hero"><div class="intro"><h1><span class="mask-line"><span data-ar="كراء السيارات">Marrakech</span></span> <span class="mask-line"><span data-ar="في مراكش">en voiture</span></span></h1><p data-ar="تسلّم السيارة فمطار المنارة أو وسط المدينة. اختار التواريخ باش تعرف الثمن الإجمالي.">Retrait à l’aéroport Ménara ou en centre-ville. Choisissez vos dates pour connaître le montant de la location.</p><div class="action-mask"><a class="btn" href="#trip"><span data-ar="شوف السيارات">Voir les voitures</span></a></div></div><button type="button" class="leadCar" data-id="4"><img src="menara.webp" width="1200" height="800" fetchpriority="high" alt="Dacia Duster"><span><b dir="ltr">Dacia Duster</b><span data-ar="احجز السيارة">Réserver ce modèle</span></span></button></div></div>
 <section id="trip">
 <div class="top"><h2 data-ar="مدة الكراء">Vos dates</h2><div class="quick"><button data-days="3" data-ar="3 أيام">3 jours</button><button data-days="7" data-ar="أسبوع">7 jours</button></div></div>
 <div id="dates">
