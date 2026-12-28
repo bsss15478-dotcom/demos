@@ -31,7 +31,7 @@ p{margin:0}
 h1{font-size:clamp(58px,7.35vw,123px);line-height:.94}
 .intro p{max-width:min(87%,356px);margin-block:26px 32px;color:#344758}
 .action-mask a:after{content:'↓';font:20px Arial}
-.showcase{height:clamp(490px,44vw,700px);background:var(--stone)}
+.mask-line{display:block}
 .catalog-caption{position:absolute;inset-inline-start:5%;top:5%;font-size:13px}
 #trip{padding-block:clamp(42px,5vw,80px) 12px}
 #dates,form{display:grid;gap:20px;grid-template-columns:repeat(4,minmax(0,1fr));margin-block:28px}
@@ -54,10 +54,6 @@ label input,label select{display:block;width:100%;margin-top:6px;height:51px;fon
 .info .row{padding-top:18px;border-top:var(--rule);flex-wrap:wrap;gap:12px}
 .info b{font:var(--serif);font-size:32px}.info b span{font:14px var(--sans)}
 .info button{padding:12px 26px}
-#request{display:grid;grid-template-columns:37% 1fr;align-items:start;gap:8%;background:var(--ink);color:white;padding:clamp(30px,5vw,80px)}
-#request p{margin-block:20px;color:#dae0e4}
-#estimate{white-space:pre-line;display:block;padding-top:18px;border-top:1px solid #ffffff55;font-weight:400}
-#request a{font-size:14px}
 form{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}
 .wide{grid-column:1/-1}
 form .btn{color:var(--ink);background:var(--foil)}
@@ -79,7 +75,7 @@ html[dir=rtl] h2{font-size:clamp(28px,3vw,46px)}
 [dir=rtl] .quick button{font-size:16px}
 @media(max-width:980px){
  nav{display:none}
- #request,.trust>div{grid-template-columns:1fr;gap:24px}
+ .trust>div{grid-template-columns:1fr;gap:24px}
  #dates{grid-template-columns:repeat(2,minmax(0,1fr))}
  .grid article{gap:4%}
  .info .row{flex-wrap:wrap}
@@ -112,8 +108,8 @@ html[dir=rtl] h2{font-size:clamp(28px,3vw,46px)}
  .info small,.rate{padding-block:8px;font-size:14px}
  .info b{font-size:27px}
  .info button{padding:11px 18px}
- #request{width:100%;padding:36px 5%}
- form label:nth-child(-n+2){grid-column:1/-1}
+
+
  .trust{padding-block:44px}.foot{display:grid}
  .foot small{font-size:13px}
 }
@@ -123,3 +119,48 @@ html[dir=rtl] h2{font-size:clamp(28px,3vw,46px)}
  .photo{transition:transform .75s ease}
  @media(hover:hover){article:hover .photo{transform:scale(1.012)}}
 }
+.leadCar{padding:0;border:0;min-width:0;position:relative;display:flex;flex-direction:column;background:var(--ink);color:white}
+.leadCar img{display:block;width:100%;height:auto;flex:1;object-fit:cover;min-height:0}
+.leadCar>span{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 5%}
+.leadCar b{font:500 24px Edition,serif}
+.leadCar span span{border-bottom:1px solid var(--foil)}
+article[data-id]{cursor:pointer}
+#count{font-weight:600}
+.invalid,#estimate small{color:#923923}
+body:has(dialog[open]){overflow:hidden}
+#request{width:min(100%,590px);max-width:100%;padding:0;max-height:94dvh;overscroll-behavior:contain}
+.sheetHead{position:sticky;top:0;background:var(--ink);color:white;display:flex;align-items:center;justify-content:space-between;padding:13px 5%;z-index:2;gap:10px}
+#model,html[dir=rtl] #model{font:500 clamp(26px,6vw,38px)/1.15 Edition,Georgia,serif;outline:none}
+#dismiss{background:transparent;border:0;font:30px Arial;padding:0;width:44px}
+#booking{padding:20px 5% 26px;gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#booking p{font-size:13px;color:#465868}
+#booking label{font-size:13px}
+#booking input,#booking select{height:46px;padding:7px;font-size:16px}
+#booking .btn{background:var(--ink);color:white}
+#estimate{background:var(--paper);padding:14px;font-size:15px;line-height:1.7}
+#estimate b{font-weight:500}
+#estimate .row:last-of-type{border-top:var(--rule);margin-top:7px;padding-top:7px;font-weight:bold}
+#estimate .row:last-of-type b{font-weight:700;font-size:20px}
+#estimate .row{flex-wrap:wrap;gap:4px}
+#preview .row{flex-wrap:wrap}
+@media(max-width:700px){
+ .leadCar{order:-1}
+ .leadCar>span{padding-block:10px}
+ .leadCar b{font-size:21px}
+ .mask-line{display:inline}
+ .mask-line+.mask-line:before{content:' '}
+ h1{font-size:9.6vw}
+ [dir=rtl] h1{font-size:8.5vw}
+ .intro,[dir=rtl] .intro{padding-block:22px}
+ #trip{padding-top:28px}
+ #dates{gap:12px}
+ #request{margin:auto 0 0;max-height:95dvh}
+ #booking{gap:12px 9px}
+ #booking input[type=date]{font-size:14px}
+ #booking label:has(#time){grid-column:1/-1}
+ #flightBox{grid-column:1/-1}
+ #fleet{padding-top:22px}
+ .rate{flex-wrap:wrap}
+}
+@media(max-width:359px){#booking{grid-template-columns:1fr}.leadCar>span{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}

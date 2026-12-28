@@ -2,133 +2,38 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0E2436">
 <title>Vyroqa | Location de voitures à Marrakech</title>
 <link rel="stylesheet" href="edition.css">
-<style>
-.animated-folio:after{content:"";display:block;height:38vh;height:31svh}
-.animated-folio .hero{position:sticky;top:0}
-.showcase{position:relative;isolation:isolate;overflow:hidden;background:var(--stone);color:var(--ink);container-type:size}
-.showcase .still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:6}
-.exhibit{display:none}
-.loaded .exhibit{display:block}
-.loaded .still{visibility:hidden}
-.exhibit,.stone,.courtyard{position:absolute;inset:0}
-.stone{background:linear-gradient(116deg,#fff6e8b0,transparent 44%,#95795338),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='s'%3E%3CfeTurbulence baseFrequency='.018 .04' numOctaves='5' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath fill='%23b49b71' filter='url(%23s)' opacity='.24' d='M0 0h420v420H0z'/%3E%3C/svg%3E")}
-.courtyard{background:linear-gradient(#30251713,#25180566),url(menara.webp) left top/144% auto;opacity:0}
-.courtyard:after{content:"";position:absolute;inset:0 0 0 50%;background:inherit;background-size:100% 100%,288% auto;transform:scaleX(-1)}
-.stage{position:absolute;inset:0 0 46px;perspective:1150px;direction:ltr}
-.volume{position:absolute;width:min(42cqw,53cqh);aspect-ratio:.75;left:50%;top:50%;transform-style:preserve-3d;font:normal min(2cqw,2.45cqh) Georgia,serif}
-.paper,.leaf,.face,.lining,.turn{position:absolute;inset:0;border-radius:2px 6px 6px 2px}
-.paper,.lining,.turn{background:linear-gradient(90deg,#cfc2a9,#efe8d7 6%,#fffcf2 24%,#faf4e6);box-shadow:2px 2px #d2c6b1,3px 4px #fff7df,5px 6px #bbaa8b,5px 12px 19px #34210b55}
-.paper,.face,.lining,.turn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1em}
-.leaf,.turn{transform-origin:left center;transform-style:preserve-3d}
-.face,.lining{backface-visibility:hidden;-webkit-backface-visibility:hidden}
-.face{background:linear-gradient(90deg,#071421,#203951 3%,#09192a 5%,transparent 9%),linear-gradient(125deg,#203b54,#102438 60%,#0a1c2c);color:var(--foil);box-shadow:inset 0 0 0 1px #071522,2px 4px 6px #180d0440}
-.face:before,.lining:before,.paper:before,.turn:before{content:"";position:absolute;inset:5% 6% 5% 9%;border:1px solid #ba965a99;outline:1px solid #bfa06566;outline-offset:3px}
-.face svg{width:24%;stroke:var(--foil)}
-.face strong,.lining strong{font-weight:400;letter-spacing:.18em;font-size:1.42em}
-.face small,.lining small,.paper small,.turn small{letter-spacing:.17em;font:normal .69em Arial;letter-spacing:.18em}
-.lining{transform:rotateY(180deg);color:#936d38}
-.paper svg,.turn svg{width:76%;stroke:#a17939;fill:none;stroke-width:1.4}
-.paper b,.turn b{font-weight:400;font-size:1.28em}
-.arch{position:absolute;bottom:6%;left:50%;width:min(68cqw,76cqh);aspect-ratio:1/1.01;background:#faf5e9;border:4px solid #f8efdd;border-radius:50% 50% 3px 3px;box-shadow:0 18px 30px #26160454,0 0 0 1px #ab884d;overflow:hidden;opacity:0;transform-origin:50% 100%}
-.portrait{position:absolute;inset:0;background-image:url(collection.webp);background-size:300% 300%}
-.legend{position:absolute;inset:auto 0 0;background:#fcf8ee;text-align:center;padding:2.5% 0;border-top:2px solid #c19d62}
-.legend strong{display:block;font:normal clamp(17px,4.6cqh,30px)/1.15 Georgia,serif}
-.legend span{font-size:clamp(11px,2.8cqh,16px);color:#74552a}
-.turn{inset:0 0 0 50%;border-radius:0;opacity:0;font:normal min(2.6cqw,2cqh) Georgia,serif}
-.tabs{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:center;direction:ltr;gap:2px;background:var(--ink)14}
-.tabs button{min-height:42px;flex:1;max-width:49px;font:14px Georgia;color:#173049;background:#f7f1e5;border:0;border-top:2px solid #c4a978;padding:0;border-radius:4px 4px 0 0}
-.tabs button[aria-pressed=true]{background:var(--ink);color:var(--foil)}
-.tabs button:focus-visible{outline:2px solid #c69a4c;outline-offset:-4px}
-.open-book{position:absolute;inset:0 0 46px;background:none;border:0;width:100%;z-index:2}
-.open-book:focus-visible{outline:2px solid #ab884d;outline-offset:-5px}
-.folio h1,.action-mask{overflow:hidden}.folio h1 span[data-ar],.folio h1 em{display:block;padding-bottom:.06em}
-.action-mask{width:fit-content}
-@keyframes unveil{from{transform:translateY(100%);opacity:0}to{transform:none;opacity:1}}
-@media(prefers-reduced-motion:no-preference){
-.animated-folio h1 span[data-ar],.animated-folio h1 em,.animated-folio .action-mask a{animation:unveil .6s cubic-bezier(.2,.7,.2,1) both}
-.animated-folio h1 span[data-ar],.animated-folio h1 em{display:block}
-.animated-folio h1 em{animation-delay:.08s}
-.animated-folio .action-mask a{animation-delay:.13s}
-}
-@media(max-width:700px){
-.animated-folio:after{height:18vh;height:18svh}
-.showcase{height:clamp(295px,86vw,418px)}
-.volume{width:min(41cqw,50cqh)}
-.arch{width:min(68cqw,73cqh)}
-.tabs button{font-size:13px}
-}
-@media(max-height:660px) and (max-width:700px),(max-height:530px){
-.animated-folio:after{height:0}.animated-folio .hero{position:relative}
-}
-.portrait{inset:-7% 0 7%}
-.courtyard{background:linear-gradient(transparent 52%,#4029108c 68%,#30231c 84%),url(menara.webp) left top/270% auto no-repeat,#956846}
-.courtyard:after{background-color:transparent;background-size:100% 100%,540% auto}
-.tabs{background:var(--ink)}
-.tabs button[aria-pressed=true]{border-top-color:var(--ink)}
-.folio h1{overflow:visible}
-.folio h1 .mask-line{display:block;overflow:hidden}
-.folio h1 .mask-line em{padding-inline-end:.07em}
-@media(min-width:701px) and (max-width:980px){.courtyard{background-size:100% 100%,auto 155%}.courtyard:after{background-size:100% 100%,auto 155%}}
-
-.face{background:linear-gradient(90deg,#061522,#203749 3%,#091e2e 5%,var(--ink) 10%);box-shadow:0 2px 1px #061722,0 18px 18px -5px #120c033d}
-.face:before{outline:0;border-color:var(--foil)}
-.face svg{width:31%}.face .etch{position:absolute;width:84%;bottom:5.5%;left:9%;opacity:.6}
-.face strong{font:var(--serif);font-size:1.65em;letter-spacing:.18em}
-.stone:before{content:'';position:absolute;inset:0;background:linear-gradient(124deg,#59402221 11%,transparent 12% 20%,#593b1515 21% 23%,transparent 24% 80%,#79522a12 81%);filter:blur(7px)}
-.tabs{background:var(--ink);gap:0}
-.tabs button{background:var(--paper);border:0;border-inline-end:1px solid #0e24361c;border-radius:0;max-width:none;font:15px Edition,Georgia;min-height:44px}
-.tabs button[aria-pressed=true]{box-shadow:inset 0 2px var(--foil)}
-.legend{color:var(--ink);background:var(--paper);border:0}
-.legend strong{font-family:Edition,Georgia}
-.legend span{color:var(--ink)}
-.arch{border:2px solid var(--paper);border-radius:50% 50% 0 0;box-shadow:0 15px 30px -12px #1b0f05ab}
-.open-book{color:transparent}
-.open-book:after{content:attr(aria-label);position:absolute;bottom:3%;right:5%;font-size:12px;color:var(--ink)}
-.open-book[hidden]{display:none}
-[dir=rtl] .open-book:after{left:5%;right:auto}
-@media(max-width:700px){.volume{width:min(40cqw,48cqh)}.open-book:after{font-size:11px}.intro h1 .mask-line{padding-bottom:.04em}}
-@media(min-width:1800px){.intro,[dir=rtl] .intro{padding-inline:12% 0}}
-</style></head><body>
+</head><body>
 <header><a class="brand" href="#" dir="ltr"><svg viewBox="0 0 40 48" fill="none" stroke="#987338" stroke-width="1.6" aria-hidden="true"><path d="M2 4H38V25Q38 35 20 45Q2 35 2 25Z"/><path d="M7 12H16M11 12L20 33L30 12M25 12H34M15 12L22 28"/></svg>VYROQA</a><nav><a href="#trip" data-ar="السيارات">Nos véhicules</a><a href="#agency" data-ar="شروط الكراء">Conditions de location</a></nav><div class="row"><button id="lang">AR</button><a class="btn" href="#trip" data-ar="طلب الحجز">Réserver</a></div></header>
-<main><div class="folio"><div class="hero"><div class="intro"><h1><span class="mask-line"><span data-ar="كراء السيارات">Marrakech</span></span><span class="mask-line"><span data-ar="في مراكش">en voiture</span></span></h1><p data-ar="تسلّم السيارة فمطار المنارة أو وسط المدينة. اختار التواريخ باش تعرف الثمن الإجمالي.">Retrait à l’aéroport Ménara ou en centre-ville. Choisissez vos dates pour connaître le montant de la location.</p><div class="action-mask"><a class="btn" href="#trip"><span data-ar="حسب ثمن الكراء">Estimer ma location</span></a></div></div><div class="showcase">
-<img class="still" src="menara.webp" alt="Dacia Duster · Marrakech" fetchpriority="high">
-<div class="exhibit">
-<div class="stone"></div><div class="courtyard"></div>
-<div class="stage" aria-hidden="true">
-<div class="volume">
-<div class="paper"><small>MARRAKECH</small>
-<svg viewBox="0 0 240 88"><path d="M11 65Q4 61 10 43L16 36 22 24Q27 20 82 17L124 18Q145 21 174 39L214 45Q230 48 229 64L221 68H207M172 68H68M32 68L11 65M17 38L167 40 136 24Q130 21 100 22L40 25 27 38M91 22L90 65M139 28L143 63M71 61H164M12 46L26 47 25 52H10M225 52L204 50 215 56H228M76 45H85M125 45H134M30 66A19 19 0 0 1 68 66M171 66A19 19 0 0 1 209 66"/><circle cx="49" cy="66" r="15"/><circle cx="190" cy="66" r="15"/><circle cx="49" cy="66" r="8"/><circle cx="190" cy="66" r="8"/></svg>
-<b></b></div>
-<div class="leaf"><div class="lining"><strong>VYROQA</strong><small>MARRAKECH</small></div><div class="face"><svg aria-hidden="true" class="etch" viewBox="0 0 250 50" fill="none" stroke-width=".64"><path d="M0 15 Q38 0 90 20 T178 23 T250 13"/><path d="M0 18 Q38 2 90 23 T178 25 T250 15"/><path d="M0 21 Q38 4 90 26 T178 27 T250 17"/><path d="M0 24 Q38 6 90 29 T178 29 T250 19"/><path d="M0 27 Q38 8 90 32 T178 31 T250 21"/><path d="M0 30 Q38 10 90 35 T178 33 T250 23"/><path d="M0 33 Q38 12 90 38 T178 35 T250 25"/><path d="M0 36 Q38 14 90 41 T178 37 T250 27"/><path d="M0 39 Q38 16 90 44 T178 39 T250 29"/><path d="M0 42 Q38 18 90 47 T178 41 T250 31"/></svg><svg viewBox="0 0 40 48" fill="none" stroke="#987338" stroke-width="1.6" aria-hidden="true"><path d="M2 4H38V25Q38 35 20 45Q2 35 2 25Z"/><path d="M7 12H16M11 12L20 33L30 12M25 12H34M15 12L22 28"/></svg><strong>VYROQA</strong><small>MARRAKECH</small></div></div>
-</div>
-<div class="arch"><div class="portrait"></div><div class="legend"><strong></strong><span></span></div><div class="turn"></div></div>
-</div>
-<button class="open-book" aria-label="Ouvrir le catalogue"></button>
-<div class="tabs" role="group" aria-label="Catalogue / الكتالوج"></div>
-</div></div>
-</div></div>
+<main><div class="folio"><div class="hero"><div class="intro"><h1><span class="mask-line"><span data-ar="كراء السيارات">Marrakech</span></span><span class="mask-line"><span data-ar="في مراكش">en voiture</span></span></h1><p data-ar="تسلّم السيارة فمطار المنارة أو وسط المدينة. اختار التواريخ باش تعرف الثمن الإجمالي.">Retrait à l’aéroport Ménara ou en centre-ville. Choisissez vos dates pour connaître le montant de la location.</p><div class="action-mask"><a class="btn" href="#trip"><span data-ar="شوف السيارات">Voir les voitures</span></a></div></div><button type="button" class="leadCar" data-id="4"><img src="menara.webp" width="1200" height="800" fetchpriority="high" alt="Dacia Duster"><span><b dir="ltr">Dacia Duster</b><span data-ar="احجز السيارة">Réserver ce modèle</span></span></button></div></div>
 <section id="trip">
-<div class="top"><h2 data-ar="حسب تكلفة الكراء">Estimez votre location</h2><div class="quick"><button data-days="3" data-ar="3 أيام">3 jours</button><button data-days="7" data-ar="أسبوع">7 jours</button></div></div>
+<div class="top"><h2 data-ar="مدة الكراء">Vos dates</h2><div class="quick"><button data-days="3" data-ar="3 أيام">3 jours</button><button data-days="7" data-ar="أسبوع">7 jours</button></div></div>
 <div id="dates">
-<label><span data-ar="تاريخ التسلّم">Départ</span><input type="date" id="start" required form="booking"></label>
-<label><span data-ar="تاريخ الإرجاع">Retour</span><input type="date" id="end" required form="booking"></label>
+<label><span data-ar="تاريخ التسلّم">Départ</span><input type="date" id="start" required></label>
+<label><span data-ar="تاريخ الإرجاع">Retour</span><input type="date" id="end" required></label>
 <label><span data-ar="عدد الركاب">Passagers</span><select id="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></label>
-<label><span data-ar="الميزانية الإجمالية بالدرهم">Budget total (DH)</span><input type="number" min="0" inputmode="numeric" id="budget" placeholder="—"></label>
+<label><span data-ar="أقصى ميزانية بالدرهم">Budget max. (DH)</span><input type="number" min="0" inputmode="numeric" id="budget" placeholder="—" step="any"></label>
 </div>
 <div class="row" id="summary"><div><strong id="count" aria-live="polite"></strong><div id="rule" data-ar="مثال توضيحي فقط. تخفيض 10٪ ابتداءً من 6 أيام على كامل المدة. التوفر والثمن النهائي بتأكيد الوكالة.">Simulation uniquement. Dès 6 jours, remise de 10 % sur toute la durée. Prix et disponibilité à confirmer.</div></div><a class="btn" href="#fleet" data-ar="شوف النتائج">Voir les résultats</a></div>
 </section>
 <section id="fleet"><div class="top"><h2 data-ar="السيارات">Nos véhicules</h2><select id="category" aria-label="Filtrer / تصفية"></select></div><p class="note" data-ar="وكالة خيالية. الصور والسيارات والأثمنة للتوضيح فقط.">Agence fictive. Véhicules, photos et tarifs donnés à titre indicatif.</p><div class="grid"></div></section>
-<section id="request"><div><h2 data-ar="طلب الحجز">Votre demande</h2><p data-ar="راجع الرسالة قبل ما تختار المستلم فواتساب. هاد التجربة ما كتسجل حتى حجز حقيقي.">Vérifiez votre message avant de choisir un destinataire sur WhatsApp. Aucune réservation réelle ne sera enregistrée.</p><b id="estimate" aria-live="polite"></b><br><a href="#trip" data-ar="تعديل المدة والركاب">Modifier les dates et les passagers</a></div><form id="booking"><label><span data-ar="السيارة">Voiture</span><select id="car"></select></label><label><span data-ar="مكان التسليم المطلوب">Lieu souhaité</span><select id="place"><option data-ar="مطار المنارة">Aéroport Ménara</option><option data-ar="وسط المدينة">Centre-ville</option></select></label><label><span data-ar="ساعة التسلّم والإرجاع">Heure de départ et de retour</span><input id="time" type="time" required value="10:00"></label><label id="flightBox"><span data-ar="رقم الرحلة (اختياري)">Vol (facultatif)</span><input id="flight" maxlength="15" placeholder="AT 400"></label><label class="wide"><span data-ar="الاسم">Votre nom</span><input id="client" autocomplete="name" required maxlength="70" pattern=".*\S.*"></label><button class="btn wide" data-ar="وجد رسالة واتساب">Préparer le message WhatsApp</button></form></section>
+<dialog id="request" aria-labelledby="model">
+<div class="sheetHead"><h2 id="model" dir="ltr" tabindex="-1"></h2><button id="dismiss" aria-label="Fermer / إغلاق">×</button></div>
+<form id="booking">
+<label><span data-ar="تاريخ التسلّم">Départ</span><input id="pickup" type="date" required></label>
+<label><span data-ar="تاريخ الإرجاع">Retour</span><input id="dropoff" type="date" required></label>
+<div class="wide" id="estimate" aria-live="polite"></div>
+<label><span data-ar="الركاب">Passagers</span><select id="riders"></select></label>
+<label><span data-ar="مكان التسليم المطلوب">Lieu souhaité</span><select id="place"><option data-ar="مطار المنارة">Aéroport Ménara</option><option data-ar="وسط المدينة">Centre-ville</option></select></label><label><span data-ar="ساعة التسلّم والإرجاع">Heure de départ et de retour</span><input id="time" type="time" required value="10:00"></label><label id="flightBox"><span data-ar="رقم الرحلة (اختياري)">Vol (facultatif)</span><input id="flight" maxlength="15" placeholder="AT 400"></label><label class="wide"><span data-ar="الاسم">Votre nom</span><input id="client" autocomplete="name" required maxlength="70" pattern=".*\S.*"></label><p class="wide" data-ar="نموذج تجريبي. راجع الطلب قبل اختيار المستلم فواتساب.">Simulation sans réservation réelle. Vérifiez le message avant de choisir le destinataire.</p><button class="btn wide" data-ar="وجد رسالة واتساب">Préparer le message WhatsApp</button></form></dialog>
 <section class="trust" id="agency"><div><h2 data-ar="شروط الكراء">Conditions de location</h2><p data-ar="قبل الحجز، تأكد مع الوكالة من السن المطلوب، رخصة السياقة، الضمان، التأمين، الكيلومترات ومصاريف التوصيل.">Vérifiez avec l’agence l’âge requis, le permis, la caution, l’assurance, le kilométrage inclus et les frais de livraison avant de réserver.</p></div></section></main>
 <footer><div class="foot"><div dir="ltr" class="brand">VYROQA</div><small data-ar="مراكش، المغرب · نموذج لوكالة خيالية">Marrakech, Maroc · Démonstration d’une agence fictive</small></div></footer>
-<dialog><h3 data-ar="رسالة واتساب">Message WhatsApp</h3><pre dir="auto"></pre><div class="row"><button id="close" data-ar="تعديل">Modifier</button><a id="send" class="btn" target="_blank" rel="noopener noreferrer" data-ar="فتح واتساب">Ouvrir WhatsApp</a></div></dialog>
+<dialog id="preview"><h3 data-ar="رسالة واتساب">Message WhatsApp</h3><pre dir="auto"></pre><div class="row"><button id="close" data-ar="تعديل">Modifier</button><a id="send" class="btn" target="_blank" rel="noopener noreferrer" data-ar="فتح واتساب">Ouvrir WhatsApp</a></div></dialog>
 
 <script>
-const $=s=>document.querySelector(s),car=$('#car'),start=$('#start'),end=$('#end'),place=$('#place');
+const $=s=>document.querySelector(s),start=$('#start'),end=$('#end'),place=$('#place');
 const cars=[['Renault Clio 5',280,1,0],['Dacia Logan',250,1,0],['Peugeot 208',320,1,1],['Hyundai i20',300,1,1],['Dacia Duster',450,3,0],['Volkswagen Golf 8',550,2,1],['Dacia Jogger',400,2,0],['Hyundai Tucson',650,3,1],['Toyota Yaris',350,1,1]];
 let ar=false,filter=0;
 const tr=(f,a)=>ar?a:f;
-cars.forEach(([name],i)=>car.add(new Option(name,i)));
+
 function render(){
 const cats=tr(['Toutes les voitures','Économiques','Familiales','SUV','Automatiques'],['الكل','اقتصادية','عائلية','SUV','أوتوماتيك']);
 const category=$('#category');
@@ -138,135 +43,93 @@ update()}
 const people=$('#people'),budget=$('#budget'),day=86400000;
 const shift=(date,n)=>new Date(Date.parse(date)+n*day).toISOString().slice(0,10);
 const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Africa/Casablanca'}).format(new Date());
-const duration=()=>Math.max(0,(end.valueAsNumber-start.valueAsNumber)/day)||0;
 const seats=i=>i===6?7:5;
-const money=n=>n+tr(' DH',' درهم');
-const total=(i,d)=>Math.round(cars[i][1]*d*(d>=6?.9:1));
+const money=n=>n.toLocaleString('fr-FR')+tr(' DH',' درهم');
 const days=d=>tr(d+(d===1?' jour':' jours'),d+(d>=3&&d<=10?' أيام':' يوم'));
+function period(a,b){
+ a.min=today();
+ b.min=shift(a.value&&a.value>=a.min?a.value:a.min,1);
+ return a.validity.valid&&b.validity.valid?(b.valueAsNumber-a.valueAsNumber)/day:0
+}
+function quote(i,d){
+ const price=cars[i][1],base=price*d,discount=d>=6?Math.round(base/10):0
+ return {price,d,base,discount,total:base-discount}
+}
+const dateError=()=>tr('Choisissez un départ à partir d’aujourd’hui et un retour après le départ.','اختار تاريخ التسلّم من اليوم وتاريخ الإرجاع من بعدو.')
 function update(){
-start.min=today();
-end.min=shift(start.value||start.min,1);
-if(end.value&&end.value<end.min)end.value='';
-let d=duration();
-const fits=i=>seats(i)>=+people.value&&(!budget.value||!d||total(i,d)<=+budget.value);
-let list=cars.map((_,i)=>i).filter(i=>fits(i)&&(!filter||filter===cars[i][2]||filter===4&&cars[i][3])).sort((a,b)=>cars[a][1]-cars[b][1]);
-document.querySelectorAll('[data-days]').forEach(b=>b.setAttribute('aria-pressed',d==b.dataset.days));
-$('#count').textContent=d?tr('Durée · ','المدة · ')+days(d)+'   /   '+tr('Résultats · ','النتائج · ')+list.length:tr('Choisissez vos deux dates','اختار تاريخ التسلّم والإرجاع');
-$('.grid').innerHTML=list.map(i=>{
-const [name,price,cat,auto]=cars[i];
-// Fuel and availability are absent from this catalogue. Display only verified specifications.
-return '<article><div class="photo" style="background-position:'+i%3*50+'% '+(7.5+Math.floor(i/3)*42.5)+'%"></div><div class="info"><h3 dir="ltr">'+name+'</h3><small><span>'+seats(i)+tr(' places',' مقاعد')+'</span><span>'+(auto?tr('Automatique','أوتوماتيك'):tr('Manuelle','يدوية'))+'</span></small><div class="rate">'+money(d>=6?price*.9:price)+tr(' / jour',' لليوم')+(d>=6?' · <del>'+money(price)+'</del>':'')+'</div><div class="row"><b>'+(d?money(total(i,d))+' <span>/ '+days(d)+'</span>':'—')+'</b><button data-id="'+i+'">'+tr('Choisir','اختيار')+'</button></div></div></article>'
-}).join('')||'<div class="wide">'+tr('Aucun modèle ne correspond à ces critères.','ما كاين حتى موديل بهاد الشروط.')+' <button id="reset">'+tr('Réinitialiser les filtres','مسح الفلاتر')+'</button></div>';
-if(!list.includes(+car.value)||!car.value)car.value=list.length?list[0]:'';
-Array.from(car.options).forEach(o=>o.disabled=!list.includes(+o.value));
-$('form button').disabled=!list.length||!d;
-if($('#reset'))$('#reset').onclick=()=>{filter=0;people.value=2;budget.value='';render()};
-document.querySelectorAll('article button').forEach(b=>b.onclick=()=>{car.value=b.dataset.id;update();$('#request').scrollIntoView()});
-$('#estimate').textContent=d&&list.length?start.value+'  →  '+end.value+'\n'+days(d)+' × '+money(cars[car.value][1]*(d>=6?.9:1))+' = '+money(total(car.value,d))+(d>=6?'\n'+tr('Économie de ','التوفير ')+money(cars[car.value][1]*d-total(car.value,d)):''):tr('Vérifiez vos dates et filtres.','راجع التواريخ والفلاتر.');
-$('#flightBox').hidden=place.selectedIndex!==0;
+ const d=period(start,end)
+ if(d)span=d
+ document.querySelectorAll('[data-days]').forEach(b=>b.setAttribute('aria-pressed',d==b.dataset.days))
+ const error=!d?dateError():!budget.validity.valid?tr('Vérifiez le budget maximal.','راجع الميزانية.'):''
+ const list=cars.map((_,i)=>i).filter(i=>seats(i)>=+people.value&&(!budget.value||quote(i,d).total<=+budget.value)&&(!filter||filter===cars[i][2]||filter===4&&cars[i][3])).sort((a,b)=>cars[a][1]-cars[b][1])
+ $('#count').textContent=error||days(d)+' · '+list.length+tr(list.length===1?' modèle':' modèles',' سيارات')+(list.length?' · '+tr('dès ','ابتداءً من ')+money(quote(list[0],d).total)+tr(' au total',' للمدة كاملة'):'')
+ $('#count').classList.toggle('invalid',!!error)
+ if(error){$('.grid').textContent=error;return}
+ $('.grid').innerHTML=list.map(i=>{
+  const [name,price,cat,auto]=cars[i],q=quote(i,d)
+  return '<article data-id="'+i+'"><div class="photo" style="background-position:'+i%3*50+'% '+(7.5+Math.floor(i/3)*42.5)+'%"></div><div class="info"><h3 dir="ltr">'+name+'</h3><small><span>'+seats(i)+tr(' places',' مقاعد')+'</span><span>'+(auto?tr('Automatique','أوتوماتيك'):tr('Manuelle','يدوية'))+'</span></small><div class="rate">'+days(d)+' × '+money(price)+(q.discount?' · −10% ('+money(q.discount)+')':'')+'</div><div class="row"><b>'+money(q.total)+' <span>'+tr('au total','المجموع')+'</span></b><button aria-haspopup="dialog" aria-label="'+tr('Réserver ','حجز ')+name+'">'+tr('Réserver','احجز')+'</button></div></div></article>'
+ }).join('')||'<div class="wide">'+tr('Aucun modèle ne correspond à ces critères.','ما كاين حتى موديل بهاد الشروط.')+' <button id="reset">'+tr('Réinitialiser les filtres','مسح الفلاتر')+'</button></div>'
+ if($('#reset'))$('#reset').onclick=()=>{filter=0;people.value=2;budget.value='';render()}
 }
 start.value=shift(today(),1);end.value=shift(start.value,3);
 document.querySelectorAll('[data-days]').forEach(b=>b.onclick=()=>{if(!start.value||start.value<today())start.value=shift(today(),1);end.value=shift(start.value,+b.dataset.days);update()});
-$('#dates').oninput=update;
+let span=3;
+$('#dates').oninput=e=>{
+ if(e.target===start&&start.value&&start.validity.valid&&end.value<=start.value)end.value=shift(start.value,span)
+ update()
+};
 $('#lang').onclick=()=>{ar=!ar;document.documentElement.lang=tr('fr','ar');document.documentElement.dir=tr('ltr','rtl');$('#lang').textContent=tr('AR','FR');document.querySelectorAll('[data-ar]').forEach(e=>{e.dataset.fr??=e.innerHTML;e.innerHTML=tr(e.dataset.fr,e.dataset.ar)});render()};
-$('form').oninput=update;
-$('form').onsubmit=e=>{e.preventDefault();update();if(!e.target.reportValidity())return;
-const message=[tr('Bonjour VYROQA, demande de location à Marrakech','السلام عليكم، بغيت نكري سيارة فمراكش'),tr('Nom','الاسم')+' : '+$('#client').value.trim(),tr('Modèle souhaité','السيارة المطلوبة')+' : '+cars[car.value][0],tr('Départ','الأخذ')+' : '+start.value+' '+$('#time').value,tr('Retour','الإرجاع')+' : '+end.value+' '+$('#time').value,tr('Livraison souhaitée','مكان التسليم المطلوب')+' : '+place.value,place.selectedIndex===0&&$('#flight').value?tr('Vol','الرحلة')+' : '+$('#flight').value:'',tr('Passagers','الركاب')+' : '+people.value,tr('Estimation indicative','المجموع التقديري')+' : '+days(duration())+' · '+money(total(car.value,duration())),tr('Pouvez-vous confirmer la disponibilité, le prix total et les conditions ?','واش ممكن تأكدو ليا التوفر والثمن الإجمالي والشروط؟')].filter(Boolean).join('\n');
-$('pre').textContent=message;$('#send').href='https://wa.me/?text='+encodeURIComponent(message);$('dialog').showModal()};
-$('#close').onclick=()=>$('dialog').close();
+const sheet=$('#request'),pickup=$('#pickup'),dropoff=$('#dropoff'),riders=$('#riders')
+let selected=null,returnTo,bookSpan=3
+function estimate(){
+ const d=period(pickup,dropoff),q=quote(selected,d)
+ if(d)bookSpan=d
+ const row=(key,val)=>'<div class="row"><span>'+key+'</span><b>'+val+'</b></div>'
+ $('#estimate').innerHTML=!d?dateError():row(days(d)+' × '+money(q.price),money(q.base))+
+ (q.discount?row(tr('Remise de 10 %','تخفيض 10٪'),'−'+money(q.discount)):'')+
+ row(tr('Total estimé','المجموع التقديري'),money(q.total))+
+ (budget.value&&q.total>+budget.value?'<small>'+tr('Ce montant dépasse votre budget.','هاد الثمن فوق الميزانية اللي حددتي.')+'</small>':'')
+ $('#booking button').disabled=!d
+ $('#flightBox').hidden=place.selectedIndex!==0
+ return q
+}
+document.querySelectorAll('.grid,.leadCar').forEach(el=>el.onclick=e=>{
+ const card=e.target.closest('[data-id]')
+ if(!card)return
+ if(!period(start,end)){ $('#trip').scrollIntoView();update();return }
+ if(+people.value>seats(+card.dataset.id)){
+  $('#count').textContent=tr('Ce modèle ne dispose que de 5 places.','هاد السيارة فيها غير 5 مقاعد.')
+  $('#summary').scrollIntoView()
+  return
+ }
+ selected=Number(card.dataset.id)
+ returnTo=card.querySelector('button')||card
+ $('#model').textContent=cars[selected][0]
+ pickup.value=start.value;dropoff.value=end.value;bookSpan=span
+ riders.replaceChildren(...Array.from({length:seats(selected)},(_,i)=>new Option(i+1,i+1)))
+ riders.value=Math.min(seats(selected),+people.value)
+ estimate()
+ sheet.showModal();sheet.scrollTop=0;$('#model').focus({preventScroll:true})
+})
+$('#dismiss').onclick=()=>sheet.close()
+sheet.onclose=()=>{
+ if(period(pickup,dropoff)&&(pickup.value!==start.value||dropoff.value!==end.value||people.value!==riders.value)){
+  start.value=pickup.value;end.value=dropoff.value;people.value=riders.value
+  update()
+  if(!returnTo.isConnected)returnTo=$('article[data-id="'+selected+'"] button')||$('#category')
+ }
+ selected=null;returnTo?.focus({preventScroll:true})
+}
+$('#booking').oninput=e=>{
+ if(e.target===pickup&&pickup.value&&pickup.validity.valid&&dropoff.value<=pickup.value)dropoff.value=shift(pickup.value,bookSpan)
+ estimate()
+}
+$('#booking').onsubmit=e=>{
+ e.preventDefault()
+ const q=estimate()
+ if(!q.d||!e.target.reportValidity())return
+const message=[tr('Bonjour VYROQA, demande de location à Marrakech','السلام عليكم، بغيت نكري سيارة فمراكش'),tr('Nom','الاسم')+' : '+$('#client').value.trim(),tr('Modèle souhaité','السيارة المطلوبة')+' : '+cars[selected][0],tr('Départ','الأخذ')+' : '+pickup.value+' '+$('#time').value,tr('Retour','الإرجاع')+' : '+dropoff.value+' '+$('#time').value,tr('Livraison souhaitée','مكان التسليم المطلوب')+' : '+place.value,place.selectedIndex===0&&$('#flight').value?tr('Vol','الرحلة')+' : '+$('#flight').value:'',tr('Passagers','الركاب')+' : '+riders.value,tr('Estimation indicative','المجموع التقديري')+' : '+days(q.d)+' × '+money(q.price)+(q.discount?' − '+money(q.discount)+' (10%)':'')+' = '+money(q.total),tr('Pouvez-vous confirmer la disponibilité, le prix total et les conditions ?','واش ممكن تأكدو ليا التوفر والثمن الإجمالي والشروط؟')].filter(Boolean).join('\n');
+$('pre').textContent=message;$('#send').href='https://wa.me/?text='+encodeURIComponent(message);$('#preview').showModal()};
+$('#close').onclick=()=>$('#preview').close();
 render()
-;(()=>{
- const root=$('.folio'),cover=$('.leaf'),book=$('.volume'),arch=$('.arch'),scene=$('.courtyard'),opener=$('.open-book'),turn=$('.turn'),tabs=$('.tabs');
- const motion=matchMedia('(prefers-reduced-motion: reduce)');
- const lite=(navigator.deviceMemory<=2||navigator.hardwareConcurrency<=2||navigator.connection?.saveData);
- const still=()=>motion.matches||lite;
- const clamp=x=>Math.max(0,Math.min(1,x));
- const ease=x=>{x=clamp(x);return x*x*(3-2*x)};
- let selected=4,visible=true,forced=false,frame=0,swap=0,begin=0,last=0,from=0;
- turn.innerHTML=$('.paper').innerHTML;
- function label(i){
-   const [name,price,cat]=cars[i];
-   const category=tr(['','Économique','Familiale','SUV'],['','اقتصادية','عائلية','SUV'])[cat];
-   return category+' · '+money(duration()>=6?price*.9:price)+tr(' / jour',' لليوم')
- }
- function details(){
-   const i=selected,name=cars[i][0];
-   opener.setAttribute('aria-label',tr('Ouvrir le catalogue','فتح الكتالوج'));
-   $('.paper b').textContent=$('.legend strong').textContent=name;
-   $('.legend span').textContent=label(i);
-   $('.legend').dir=ar?'rtl':'ltr';
-   $('.portrait').style.backgroundPosition=i%3*50+'% '+Math.floor(i/3)*50+'%';
-   Array.from(tabs.children).forEach((b,n)=>{
-     b.setAttribute('aria-pressed',i===n);
-     b.title=cars[n][0];b.setAttribute('aria-label',cars[n][0]+' · '+label(n))
-   });
- }
- function pose(p){
-   let opening=ease(p/.47),lift=ease((p-.44)/.4),reveal=ease((p-.65)/.35);
-   book.style.transform='translate(-'+(50-50*opening)+'%,-50%) rotateX('+(19+opening*16)+'deg) rotateZ('+(-9+9*opening)+'deg) scale('+(1-.1*opening-.22*reveal)+')';
-   cover.style.transform='rotateY('+(-177*opening)+'deg)';
-   book.style.opacity=1-.84*reveal;
-   arch.style.transform='translate(-50%,'+(27*(1-lift))+'%) rotateX('+(47*(1-lift))+'deg) scale('+(.7+.30*lift)+')';
-   arch.style.opacity=lift;
-   scene.style.opacity=reveal;
-   opener.hidden=p>.97;opener.style.opacity=1-ease(p*6);
- }
- function draw(now){
-   frame=0;if(!visible)return;
-   const run=root.offsetHeight-$('.hero').offsetHeight;
-   if(scrollY===0&&!begin&&forced&&!swap&&last>.97&&root.dataset.scrolled){forced=false;delete root.dataset.scrolled}
-   if(scrollY>0)root.dataset.scrolled='yes'
-   const p=still()?1:forced?1:clamp((document.querySelector('header').offsetHeight-root.getBoundingClientRect().top)/Math.max(run+document.querySelector('header').offsetHeight,1));
-   if(!begin&&!forced&&!still()&&p>.08&&last<.09){begin=now;from=last;forced=true}
-   if(begin){
-     const t=still()?1:clamp((now-begin)/760);
-     last=from+(1-from)*ease(t);if(t>=1)begin=0;
-   }else last=p;
-   pose(last);
-   if(swap){
-     const t=still()?1:clamp((now-swap)/760);
-     turn.style.transform='perspective(600px) rotateY('+(-176*ease(t))+'deg)';
-     turn.style.opacity=Math.min(1,t*10,(1-t)*5);
-     if(t>=1)swap=0;
-   }
-   if(begin||swap)queue()
- }
- function queue(){if(visible&&!frame)frame=requestAnimationFrame(draw)}
- function open(){
-   if(last<.98&&!still()&&!begin){from=last;begin=performance.now()}
-   forced=true;queue()
- }
- opener.onclick=open;
- cars.forEach(([name],i)=>{
-   const b=document.createElement('button');b.textContent=String(i+1).padStart(2,'0');
-   b.onclick=()=>{
-     if(selected!==i){
-       selected=i;turn.querySelector('b').textContent=name;details();
-       if(!still()){
-         swap=performance.now();
-         $('.portrait').getAnimations().forEach(a=>a.cancel());
-         $('.portrait').animate([{opacity:0,transform:'scale(.94) translateY(6%)'},{opacity:1,transform:'none'}],{duration:720,easing:'ease-out'})
-       }
-     }
-     open()
-   };tabs.append(b)
- });
- function setup(){
-   root.classList.toggle('animated-folio',!still());
-   if(still()){begin=swap=0;turn.style.opacity=0}
-   details();queue()
- }
- const sheet=new Image();
- sheet.onload=()=>{
-   if(!('IntersectionObserver' in window)||!CSS.supports('width:1cqw'))return;
-   setup();pose(still()?1:0);
-   root.classList.add('loaded');
-   new IntersectionObserver(([e])=>{visible=e.isIntersecting;if(visible)queue()}).observe(root);
-   addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);
-   motion.addEventListener('change',setup);
-   $('#lang').addEventListener('click',details);
-   new MutationObserver(details).observe($('#count'),{childList:true});
- };
- sheet.src='collection.webp'
-})();
 </script></body></html>
