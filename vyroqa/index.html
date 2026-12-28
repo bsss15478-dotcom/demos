@@ -154,7 +154,7 @@ body:has(dialog[open]){overflow:hidden}
  #request{margin:auto 0 0;max-height:95dvh}
  #booking{gap:12px 9px}
  #booking input[type=date]{font-size:14px}
- #booking label:has(#time){grid-column:1/-1}
+
  #flightBox{grid-column:1/-1}
  #fleet{padding-top:22px}
  .rate{flex-wrap:wrap}
@@ -222,7 +222,7 @@ html[dir=rtl] .signature h1{font-size:30px}
 <label><span data-ar="تاريخ الإرجاع">Retour</span><input id="dropoff" type="date" required></label>
 <div class="wide" id="estimate" aria-live="polite"></div>
 <label><span data-ar="الركاب">Passagers</span><select id="riders"></select></label>
-<label><span data-ar="مكان التسليم المطلوب">Lieu souhaité</span><select id="place"><option data-ar="مطار المنارة">Aéroport Ménara</option><option data-ar="وسط المدينة">Centre-ville</option></select></label><label><span data-ar="ساعة التسلّم والإرجاع">Heure de départ et de retour</span><input id="time" type="time" required value="10:00"></label><label id="flightBox"><span data-ar="رقم الرحلة (اختياري)">Vol (facultatif)</span><input id="flight" maxlength="15" placeholder="AT 400"></label><label class="wide"><span data-ar="الاسم">Votre nom</span><input id="client" autocomplete="name" required maxlength="70" pattern=".*\S.*"></label><p class="wide" data-ar="نموذج تجريبي. راجع الطلب قبل اختيار المستلم فواتساب.">Simulation sans réservation réelle. Vérifiez le message avant de choisir le destinataire.</p><button class="btn wide" data-ar="وجد رسالة واتساب">Préparer le message WhatsApp</button></form></dialog>
+<label><span data-ar="مكان التسليم المطلوب">Lieu souhaité</span><select id="place"><option data-ar="مطار المنارة">Aéroport Ménara</option><option data-ar="وسط المدينة">Centre-ville</option></select></label><label id="flightBox"><span data-ar="رقم الرحلة (اختياري)">Vol (facultatif)</span><input id="flight" maxlength="15" placeholder="AT 400"></label><label class="wide"><span data-ar="الاسم">Votre nom</span><input id="client" autocomplete="name" required maxlength="70" pattern=".*\S.*"></label><p class="wide" data-ar="نموذج تجريبي. راجع الطلب قبل اختيار المستلم فواتساب.">Simulation sans réservation réelle. Vérifiez le message avant de choisir le destinataire.</p><button class="btn wide" data-ar="وجد رسالة واتساب">Préparer le message WhatsApp</button></form></dialog>
 <section class="trust" id="agency"><div><h2 data-ar="شروط الكراء">Conditions de location</h2><p data-ar="قبل الحجز، تأكد مع الوكالة من السن المطلوب، رخصة السياقة، الضمان، التأمين، الكيلومترات ومصاريف التوصيل.">Vérifiez avec l’agence l’âge requis, le permis, la caution, l’assurance, le kilométrage inclus et les frais de livraison avant de réserver.</p></div></section></main>
 <footer><div class="foot"><div dir="ltr" class="brand">VYROQA</div><small data-ar="مراكش، المغرب · نموذج لوكالة خيالية">Marrakech, Maroc · Démonstration d’une agence fictive</small></div></footer>
 <dialog id="preview"><h3 data-ar="رسالة واتساب">Message WhatsApp</h3><pre dir="auto"></pre><div class="row"><button id="close" data-ar="تعديل">Modifier</button><a id="send" class="btn" target="_blank" rel="noopener noreferrer" data-ar="فتح واتساب">Ouvrir WhatsApp</a></div></dialog>
@@ -327,7 +327,7 @@ $('#booking').onsubmit=e=>{
  e.preventDefault()
  const q=estimate()
  if(!q.d||!e.target.reportValidity())return
-const message=[tr('Bonjour VYROQA, demande de location à Marrakech','السلام عليكم، بغيت نكري سيارة فمراكش'),tr('Nom','الاسم')+' : '+$('#client').value.trim(),tr('Modèle souhaité','السيارة المطلوبة')+' : '+cars[selected][0],tr('Départ','الأخذ')+' : '+pickup.value+' '+$('#time').value,tr('Retour','الإرجاع')+' : '+dropoff.value+' '+$('#time').value,tr('Livraison souhaitée','مكان التسليم المطلوب')+' : '+place.value,place.selectedIndex===0&&$('#flight').value?tr('Vol','الرحلة')+' : '+$('#flight').value:'',tr('Passagers','الركاب')+' : '+riders.value,tr('Estimation indicative','المجموع التقديري')+' : '+days(q.d)+' × '+money(q.price)+(q.discount?' − '+money(q.discount)+' (10%)':'')+' = '+money(q.total),tr('Pouvez-vous confirmer la disponibilité, le prix total et les conditions ?','واش ممكن تأكدو ليا التوفر والثمن الإجمالي والشروط؟')].filter(Boolean).join('\n');
+const message=[tr('Bonjour VYROQA, demande de location à Marrakech','السلام عليكم، بغيت نكري سيارة فمراكش'),tr('Nom','الاسم')+' : '+$('#client').value.trim(),tr('Modèle souhaité','السيارة المطلوبة')+' : '+cars[selected][0],tr('Départ','الأخذ')+' : '+pickup.value,tr('Retour','الإرجاع')+' : '+dropoff.value,tr('Livraison souhaitée','مكان التسليم المطلوب')+' : '+place.value,place.selectedIndex===0&&$('#flight').value?tr('Vol','الرحلة')+' : '+$('#flight').value:'',tr('Passagers','الركاب')+' : '+riders.value,tr('Estimation indicative','المجموع التقديري')+' : '+days(q.d)+' × '+money(q.price)+(q.discount?' − '+money(q.discount)+' (10%)':'')+' = '+money(q.total),tr('Pouvez-vous confirmer la disponibilité, le prix total et les conditions ?','واش ممكن تأكدو ليا التوفر والثمن الإجمالي والشروط؟')].filter(Boolean).join('\n');
 $('pre').textContent=message;$('#send').href='https://wa.me/?text='+encodeURIComponent(message);$('#preview').showModal()};
 $('#close').onclick=()=>$('#preview').close();
 render()
